@@ -85,7 +85,7 @@ deck 7 - VIP quarters/Holotheater/Hazardous Storage
 deck 8 - Armory/Shooting Range/Halls of the Jedi  
 deck 9 - Guest Quarters/Auxiliary Turbolift(top)  
 deck 10 - Machine shops  
-deck 11 - Hydroponics/civilian evacuation shelters/Non-Hazardous storage  
+deck 11 - Hydroponics/Civilian Evacuation Shelters/Non-Hazardous Storage  
 deck 12 - Science Labs/Bathroom  
 deck 13 - Sickbay  
 deck 14 - Cargo Control/Engineering Offices  
@@ -97,43 +97,43 @@ deck 18 - Missile Access/Basketball Courts/Shuttle Bays/Cannon Access/Engine Con
 Design Challenges
 ----- 
 
-Side to side roundness of the hangar area 
+Side to side roundness of the hangar area  
 This area should be more round but there was no way to do that such that it would
 look proper.  Seemingly only one angle is available when you need to make a wedge
 shape.  If you carry this angle on to the middle of the ship then it becomes too
 tall.
 
-Slope of hangar area
+Slope of hangar area  
 This area should have a slight slope front to back but there was to way to do
 that without it looking blocky or stepped.  The smallest angle available is with
 the 4 blocks across and 1 block high angled beam.  This angle is 14 degrees and
 we need closer to 5 degrees for this area.
 
-3rd "strake" on bridge tower area
+3rd "strake" on bridge tower area  
 This area should have a 3rd upwards angle along the outside.  There was no way to
 add this without losing critical space or changing the scale of the whole ship.
 
-"Windows" of light along sides of hangar and wing area
+"Windows" of light along sides of hangar and wing area  
 This is an area in which the models used in the movies do not seem correct with
 regards to their proportions.  If these were windows that would mean that area 
 would be nearly 20 decks high.  There is really not enough room here for 20 
 decks even in a full size Venator.  In the movies these may not be windows at
 all, but merely lights.
 
-Smaller windows on bridge tower area   
+Smaller windows on bridge tower area  
 This area should be populated with several more windows.  We only have one size  
 of glass block to work with here so smaller windows are out.
 
-Engine nacelle area
+Engine nacelle area  
 This area should be much more thick leading out to the engine nozzles.  I used 
 the largest piece available which was the machinery decoration.  This allows the 
 shape of the large round ion engines to blend in with an albeit smaller size.
 
-Wing Shape
+Wing shape  
 The wings should be more smooth.  Because the bottom of the ship is cut in half
 there needs to be more room for taller cargo.  A bulge was added to the wings to allow
 for that.
  
-Turbolaser Mount Height
+Turbolaser mount height  
 The turbolasers should be tucked into the hull.  Because of the shape of the
 wings the turbolasers had to be raised up to provide a good firing position.
