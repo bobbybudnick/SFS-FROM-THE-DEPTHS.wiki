@@ -19,82 +19,84 @@ multiplayer lest they cause an arms race.  Remember as Guinan says "this is not 
 
 Weapons
 -----
-Primary - 8 x heavy dual turbolaser cannons
-Secondary - 1 x pop-up particle cannon "Burt"
-Tertiary - 4 x heavy proton torpedo launchers
+Primary - 8 x heavy dual turbolaser cannons  
+Secondary - 1 x pop-up particle cannon "Burt"  
+Tertiary - 4 x heavy proton torpedo launchers  
 Quaternary - 40 x point defense lasers
 
 Features - open plan "cruise ship" design to save blocks
 -----
-room to jog around the hangar bay
-2 basketball courts
-twin secret passages
-sickbay
-armory
-shooting range
-commanding officer's suites
+room to jog around the hangar bay  
+2 basketball courts  
+twin secret passages  
+sickbay  
+armory  
+shooting range  
+commanding officer's suites  
 3 turbolifts  
-quarters for all staff
-guest quarters
-vip quarters 
-machine shops   
-hydroponics labs
+quarters for all staff  
+guest quarters  
+vip quarters  
+machine shops  
+hydroponics labs  
 science labs  
-1 large 50x200 cargo area   
-2 medium 50x100  cargo areas
-4 small 50x50 cargo areas 
-holotheater with box seats
-2 engineering wings
-engineering offices
-engine control room
-hangar control room
-hangar for 36 xwing size fighters and more
-1 forward cargo door
-2 side cargo doors and associated airlocks
-2 shuttle bays and associated airlocks
-1 top cargo door
-security office    
-brig
-security checkpoint
-combat information center
-combat operations center 
-galley   
-crew mess
-officer's mess
-commanding officer's mess
-pilot's ready room
-pilot's staging room
-ship operations 
-3 bathrooms
-2 food coolers
-2 ammo storage
-2 item storage        
-spare parts storage
-main reactor
+1 large 50x200 cargo area  
+2 medium 50x100  cargo areas  
+4 small 50x50 cargo areas  
+holotheater with box seats  
+2 engineering wings  
+engineering offices  
+engine control room  
+hangar control room  
+hangar for 36 xwing size fighters and more  
+1 forward cargo door  
+2 side cargo doors and associated airlocks  
+2 shuttle bays and associated airlocks  
+1 top cargo door  
+security office
+brig  
+security checkpoint  
+combat information center  
+combat operations center  
+galley  
+crew mess  
+officer's mess  
+commanding officer's mess  
+pilot's ready room  
+pilot's staging room  
+ship operations  
+3 bathrooms  
+2 food coolers  
+2 ammo storage  
+2 item storage  
+spare parts storage  
+main reactor  
+2 astrometrics rooms
 
 Ship Plan - rooms by entrance deck
 ----- 
-deck 1 - Bridge/Aerospace Control Tower
-deck 2 - Astrometrics/Commanding Officer's Bedroom
-deck 3 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations
-deck 4 - Security Checkpoint/Officer's Lounge/Main Turbolifts(top)
+deck 1 - Bridge/Aerospace Control Tower  
+deck 2 - Astrometrics/Commanding Officer's Bedroom  
+deck 3 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations  
+deck 4 - Security Checkpoint/Officer's Lounge/Main Turbolifts(top)  
 deck 5 - Officer's Quarters  
-deck 6 - VIP lounge/Box Seats
-deck 7 - VIP quarters/Holotheater/Hazardous Storage
-deck 8 - Armory/Shooting Range/Halls of the Jedi
-deck 9 - Guest Quarters/Auxiliary Turbolift(top)
-deck 10 - Machine shops
-deck 11 - Hydroponics/civilian evacuation shelters/Non-Hazardous storage
-deck 12 - Science Labs/Bathroom
-deck 13 - Sickbay
-deck 14 - Cargo Control/Engineering Offices
-deck 15 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites
-deck 16 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor
-deck 17 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room
+deck 6 - VIP lounge/Box Seats  
+deck 7 - VIP quarters/Holotheater/Hazardous Storage  
+deck 8 - Armory/Shooting Range/Halls of the Jedi  
+deck 9 - Guest Quarters/Auxiliary Turbolift(top)  
+deck 10 - Machine shops  
+deck 11 - Hydroponics/civilian evacuation shelters/Non-Hazardous storage  
+deck 12 - Science Labs/Bathroom  
+deck 13 - Sickbay  
+deck 14 - Cargo Control/Engineering Offices  
+deck 15 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
+deck 16 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
+deck 17 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
 deck 18 - Missile Access/Basketball Courts/Shuttle Bays/Cannon Access/Engine Control
 
 Design Challenges
 ----- 
+
 Side to side roundness of the hangar area 
 This area should be more round but there was no way to do that such that it would
 look proper.  Seemingly only one angle is available when you need to make a wedge
