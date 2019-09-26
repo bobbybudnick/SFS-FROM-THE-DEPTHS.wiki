@@ -53,7 +53,7 @@ hangar for 36 xwing size fighters and more
 2 side cargo doors and associated airlocks  
 2 shuttle bays and associated airlocks  
 1 top cargo door  
-security office
+security office  
 brig  
 security checkpoint  
 combat information center  
