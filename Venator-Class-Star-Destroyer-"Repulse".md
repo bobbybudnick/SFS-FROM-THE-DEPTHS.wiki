@@ -101,7 +101,7 @@ Top - 4 escape pods for bridge crew too far away from the hangar
 Middle - Safe rooms high enough in the superstructure to avoid byproducts of hypermatter
 reactor explosions and subsequent ship breakup  
 
-Bottom - Crew closer to the hangar should move to the closest vehicle
+Bottom - Crew closer to the hangar should move to the closest available vehicle
 
 Design Challenges
 ----- 
