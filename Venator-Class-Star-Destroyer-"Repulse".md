@@ -94,6 +94,13 @@ deck 16 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor
 deck 17 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
 deck 18 - Missile Access/Basketball Courts/Shuttle Bays/Cannon Access/Engine Control
 
+Evacuation Procedure - from ship top to bottom
+-----
+4 escape pods for bridge crew too far away from the hangar  
+safe rooms high enough in the superstructure to avoid byproducts of hypermatter
+reactor explosions and subsequent ship breakup  
+crew closer to the hangar should move to the closest vehicle
+
 Design Challenges
 ----- 
 
