@@ -1,0 +1,137 @@
+This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars.  Room for at least hundreds of individuals.
+
+Description
+-----    
+"Flatbottom" Venator star ship variant designed for easier planetary landings.  Variously described as a Star Destroyer or Attack Cruiser.  More accurately it could be described as an LA (Landing Assault Ship) compared to a standard Venator as a BC (Battlecarrier). Slightly shorter for landing in uneven terrain.  These compromises save on many blocks and make the entire design a reality.  The ship retains it's name "Repulse" from the time of the Clone Wars.
+
+Backstory
+-----    
+Found by early rebellion sympathizers mothballed in a crater on Kuat 4.  It apparently experienced unworkable computer glitches during construction.  Dug out and taken to rebel space enclosed within the bulk carrier "Olympus" mere days before an imperial fleet arrived to secure the yards and system.  A slow fitting out and restoration process has been ongoing as supplies permit.  Jointly designed by Palpatine and General Skywalker to be a part of the Open Circle Fleet.  The designers intended the ship to lead a group of Acclamator ships from orbit all the way to the surface.
+
+Importance of Training
+-----
+Commanding a million ton vessel requires significant training to deal with the complex systems and slow handling.  Organize a series of training missions to familiarize yourself with the capabilities of the ship.  As well these ships did not go into battle alone.  At minimum they should be included as part of a small "task force".  The air wing should be used to maximum effect before closing within weapons range.
+
+The Balance of Power
+-----
+I do not play online so I did not want to keep this myself.  This release should in no way mean that I think the included vehicles in the game should be more powerful.  I also think that ships like this should not be used in
+multiplayer lest they cause an arms race.  Remember as Guinan says "this is not a ship of war it's a ship of peace".  With that said we will continue on to the next section...
+
+Weapons
+-----
+Primary - 8 x heavy dual turbolaser cannons
+Secondary - 1 x pop-up particle cannon "Burt"
+Tertiary - 4 x heavy proton torpedo launchers
+Quaternary - 40 x point defense lasers
+
+Features - open plan "cruise ship" design to save blocks
+-----
+room to jog around the hangar bay
+2 basketball courts
+twin secret passages
+sickbay
+armory
+shooting range
+commanding officer's suites
+3 turbolifts  
+quarters for all staff
+guest quarters
+vip quarters 
+machine shops   
+hydroponics labs
+science labs  
+1 large 50x200 cargo area   
+2 medium 50x100  cargo areas
+4 small 50x50 cargo areas 
+holotheater with box seats
+2 engineering wings
+engineering offices
+engine control room
+hangar control room
+hangar for 36 xwing size fighters and more
+1 forward cargo door
+2 side cargo doors and associated airlocks
+2 shuttle bays and associated airlocks
+1 top cargo door
+security office    
+brig
+security checkpoint
+combat information center
+combat operations center 
+galley   
+crew mess
+officer's mess
+commanding officer's mess
+pilot's ready room
+pilot's staging room
+ship operations 
+3 bathrooms
+2 food coolers
+2 ammo storage
+2 item storage        
+spare parts storage
+main reactor
+
+Ship Plan - rooms by entrance deck
+----- 
+deck 1 - Bridge/Aerospace Control Tower
+deck 2 - Astrometrics/Commanding Officer's Bedroom
+deck 3 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations
+deck 4 - Security Checkpoint/Officer's Lounge/Main Turbolifts(top)
+deck 5 - Officer's Quarters  
+deck 6 - VIP lounge/Box Seats
+deck 7 - VIP quarters/Holotheater/Hazardous Storage
+deck 8 - Armory/Shooting Range/Halls of the Jedi
+deck 9 - Guest Quarters/Auxiliary Turbolift(top)
+deck 10 - Machine shops
+deck 11 - Hydroponics/civilian evacuation shelters/Non-Hazardous storage
+deck 12 - Science Labs/Bathroom
+deck 13 - Sickbay
+deck 14 - Cargo Control/Engineering Offices
+deck 15 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites
+deck 16 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor
+deck 17 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room
+deck 18 - Missile Access/Basketball Courts/Shuttle Bays/Cannon Access/Engine Control
+
+Design Challenges
+----- 
+Side to side roundness of the hangar area 
+This area should be more round but there was no way to do that such that it would
+look proper.  Seemingly only one angle is available when you need to make a wedge
+shape.  If you carry this angle on to the middle of the ship then it becomes too
+tall.
+
+Slope of hangar area
+This area should have a slight slope front to back but there was to way to do
+that without it looking blocky or stepped.  The smallest angle available is with
+the 4 blocks across and 1 block high angled beam.  This angle is 14 degrees and
+we need closer to 5 degrees for this area.
+
+3rd "strake" on bridge tower area
+This area should have a 3rd upwards angle along the outside.  There was no way to
+add this without losing critical space or changing the scale of the whole ship.
+
+"Windows" of light along sides of hangar and wing area
+This is an area in which the models used in the movies do not seem correct with
+regards to their proportions.  If these were windows that would mean that area 
+would be nearly 20 decks high.  There is really not enough room here for 20 
+decks even in a full size Venator.  In the movies these may not be windows at
+all, but merely lights.
+
+Smaller windows on bridge tower area   
+This area should be populated with several more windows.  We only have one size  
+of glass block to work with here so smaller windows are out.
+
+Engine nacelle area
+This area should be much more thick leading out to the engine nozzles.  I used 
+the largest piece available which was the machinery decoration.  This allows the 
+shape of the large round ion engines to blend in with an albeit smaller size.
+
+Wing Shape
+The wings should be more smooth.  Because the bottom of the ship is cut in half
+there needs to be more room for taller cargo.  A bulge was added to the wings to allow
+for that.
+ 
+Turbolaser Mount Height
+The turbolasers should be tucked into the hull.  Because of the shape of the
+wings the turbolasers had to be raised up to provide a good firing position.
