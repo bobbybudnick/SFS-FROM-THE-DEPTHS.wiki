@@ -8,3 +8,8 @@ Star Wars Backstory:  Repulse's escape pods have been untouched since constructi
 
 Weapons:  
 none
+
+Variants:
+
+4 - Standard version.
+
