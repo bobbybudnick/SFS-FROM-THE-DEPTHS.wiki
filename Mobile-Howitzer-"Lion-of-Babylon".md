@@ -7,10 +7,10 @@ It could be redesigned as a front line unit by removing some of the more vulnera
 Star Wars Backstory:
 Found on a derelict sleeper ship where all the crew had escaped or perished.  Rebel scientists believe the ship may have come from a nearby spiral galaxy.  It's ballistic weaponry and multi-environment design will bolster the rebellion's ranks.  Despite it's large size it fits easily in a Star Destroyer.
 
-Weapons:
-Primary - Babylon Gun
-Secondary - fast firing multipurpose cannons to sides of main gun
-Tertiary - large terrestrial VLS cell array
-Quaternary - assault cannons on sides of vehicle
+Weapons:  
+Primary - Babylon Gun  
+Secondary - fast firing multipurpose cannons to sides of main gun  
+Tertiary - large terrestrial VLS cell array  
+Quaternary - assault cannons on sides of vehicle  
 Quinary - 40mm flak gun
 
