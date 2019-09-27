@@ -1,7 +1,11 @@
 This vehicle is modeled after the fighters from Robotech, Starscream from the Transformers universe, and the Power Ranger "Zords".  Complement 1-10.
 
-It transforms from a space destroyer escort into a skyscraper sized bipedal walking robot.  Armed with missiles and dual heavy laser cannons that function in both modes.  Dual control stations for destroyer and walker modes.  Heavily shielded.  Full leg gait and walker stability system.
+It transforms from a space destroyer escort into a skyscraper sized bipedal walking robot.  Missiles and lasers function in both modes.  Dual control stations for destroyer and walker modes.  Heavily shielded.  Full leg gait and walker stability system.
 
 Arm joints could be added to improve the looks.  Additionally, the head area could be redesigned to more resemble a human face.
 
 Star Wars Backstory: This sentient robotic ship arrived in galaxy from a wormhole.  Wiped of all but the most basic memory, it claims to be called "Starscream" and is from the planet Cybertron in inter-galactic space.  Searching for a way home it has agreed to aid the rebellion until it can find another suitable wormhole.
+
+Weapons:
+Primary - 2 x Heavy single turbolasers
+Secondary - ???? x Medium proton torpedo launcher
