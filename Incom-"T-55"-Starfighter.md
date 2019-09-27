@@ -1,4 +1,4 @@
-This vehicle is a small one man starfighter based on the X-Wing seen in Star Wars.
+This vehicle is a small starfighter based on the X-Wing seen in Star Wars.  Complement 1.
 
 Capable of space and air operation and relatively easy to fly manually.  Armed with 4 small turbolasers.  Includes repair droid.  Working s-foils enhance the laser field of fire.  Can fly fully autonomous with excellent firepower to size ratio.
 
