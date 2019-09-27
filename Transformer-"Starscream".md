@@ -1,4 +1,4 @@
-This vehicle is modeled after the fighters from Robotech, Starscream from the Transformers universe, and the Power Ranger "Zords".
+This vehicle is modeled after the fighters from Robotech, Starscream from the Transformers universe, and the Power Ranger "Zords".  Complement 1-10.
 
 It transforms from a space destroyer escort into a skyscraper sized bipedal walking robot.  Armed with missiles and dual heavy laser cannons that function in both modes.  Dual control stations for destroyer and walker modes.  Heavily shielded.  Full leg gait and walker stability system.
 
