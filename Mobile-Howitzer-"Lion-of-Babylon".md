@@ -9,8 +9,8 @@ Found on a derelict sleeper ship where all the crew had escaped or perished.  Re
 
 Weapons:  
 Primary - Babylon Gun  
-Secondary - fast firing multipurpose cannons to sides of main gun  
-Tertiary - large terrestrial VLS cell array  
-Quaternary - assault cannons on sides of vehicle  
-Quinary - 40mm flak gun
+Secondary - 2 x fast firing multipurpose cannons to sides of main gun  
+Tertiary - large multi-size concussion missile VLS cell array  
+Quaternary - 2 x assault cannons on sides of vehicle  
+Quinary - 10 x 40mm flak gun
 
