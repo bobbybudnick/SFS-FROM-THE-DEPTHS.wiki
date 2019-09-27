@@ -7,5 +7,5 @@ Arm joints could be added to improve the looks.  Additionally, the head area cou
 Star Wars Backstory: This sentient robotic ship arrived in galaxy from a wormhole.  Wiped of all but the most basic memory, it claims to be called "Starscream" and is from the planet Cybertron in inter-galactic space.  Searching for a way home it has agreed to aid the rebellion until it can find another suitable wormhole.
 
 Weapons:  
-Primary - 2 x Heavy single turbolasers  
-Secondary - 8 x Medium proton torpedo launcher
+Primary - 2 x heavy single turbolasers  
+Secondary - 8 x medium proton torpedo launcher
