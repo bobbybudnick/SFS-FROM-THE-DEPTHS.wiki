@@ -152,3 +152,15 @@ that they can be stowed away into the ship when not needed.  The problem with th
 is there is no good way for the currently long laser barrels to be stowed away.  It 
 is tough to reconcile the canon ship's ability to do orbital bombardment when it's 
 barrels are so short.
+
+Variants
+-----
+
+50 - Spaceframe
+
+77 - Flying model pre-fitting out
+
+187 - Release model with prefab base and mobile howitzer as cargo
+
+188 - Release model without cargo
+
