@@ -11,5 +11,5 @@ none
 
 Variants:
 
-4 - Standard version.
+4 - Standard version for piloted control only.
 
