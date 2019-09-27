@@ -145,4 +145,10 @@ for that.
  
 Turbolaser mount height  
 The turbolasers should be tucked into the hull.  Because of the shape of the
-wings the turbolasers had to be raised up to provide a good firing position.
+wings the turbolasers had to be raised up to provide a good firing position.  
+I also wanted them to be "superfiring" in which all guns can be trained at once
+on a forward target.  It may be possible to place the gun mounts on a piston such 
+that they can be stowed away into the ship when not needed.  The problem with this
+is there is no good way for the currently long laser barrels to be stowed away.  It 
+is tough to reconcile the canon ship's ability to do orbital bombardment when it's 
+barrels are so short.
