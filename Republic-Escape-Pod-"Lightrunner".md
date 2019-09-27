@@ -6,5 +6,5 @@ Control system could use improvement.  Additionally an automated escape routine 
 
 Star Wars Backstory:  Repulse's escape pods have been untouched since construction.  Rebel engineers have wiped off the dust and are hoping for the best.
 
-Weapons:
+Weapons:  
 none
