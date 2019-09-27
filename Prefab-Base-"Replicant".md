@@ -10,3 +10,10 @@ Weapons:
 Primary - ion cannon  
 Secondary - light concussion missile box launcher  
 Tertiary - anti aircraft lasers
+
+Variants:
+
+15 - Standard version with starship dock.
+
+COMPACT - Minimized version to fit within cargo holds.
+
