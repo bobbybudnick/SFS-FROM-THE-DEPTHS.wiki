@@ -14,6 +14,6 @@ Tertiary - large multi-size concussion missile VLS cell array
 Quaternary - 2 x assault cannons on sides of vehicle  
 Quinary - 10 x 40mm flak gun
 
-46 - Standard version for manual driving and manual or AI fire control.
+46 - Standard version for piloted driving and piloted or AI fire control.
 
 COMPACT - Version with origin block on front low to ground for cargo bay parking.
