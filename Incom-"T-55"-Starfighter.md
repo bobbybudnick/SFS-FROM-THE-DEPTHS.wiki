@@ -4,4 +4,4 @@ Capable of space and air operation and relatively easy to fly manually.  Armed w
 
 Could use a small proton torpedo launcher.  Also a hyperdrive would be useful for independent operation.
 
-Star Wars Backstory: The predecessor to the successful T-65, this starfighter was available in greater numbers during the Early Rebellion.  Commanders thought nothing of filling their ships with this fighter versus the less available and more expensive T-65.  This fighter helped to relieve battlefield confusion at first given the Empire and Rebellion were known to field T-65 models.
+Star Wars Backstory: The predecessor to the successful T-65, this starfighter was available in greater numbers during the Early Rebellion.  Commanders thought nothing of filling their ships with this fighter versus the less available and more expensive T-65.  This fighter uses a conventional turbofan engine versus the T-65 which uses a microfusion turbojet.  This difference helped to relieve battlefield confusion at first given the Empire and Rebellion were known to field T-65 models.
