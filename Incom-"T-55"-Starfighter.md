@@ -9,3 +9,8 @@ Star Wars Backstory: The predecessor to the successful T-65, this starfighter wa
 Weapons:  
 Primary - 4 x turbolaser
 
+Variants:  
+
+31 - Standard version for piloted or ai flight.  AI is off by default.
+
+FLEET - Fleet optimized version for automatic carrier launching.  AI is on by default.
