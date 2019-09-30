@@ -169,7 +169,7 @@ Game Slowness
 The ship should take 1 to 5 minutes to load.  The framerate will be very low at first.  After about one minute the physics calculations catch up and you should see a noticeable speed improvement.
 
 Ship Cargo  
-Ship cargo tends to outrun the ability for the tractor beam to hold it in place over 30 meters per second.  This is a blessing and a curse.  This means top speed is limited when carrying cargo but it is also used to easy deploy the carried cargo without a huge cargo door and all the problems involved with that.
+Ship cargo tends to outrun the ability for the tractor beam to hold it in place over 30 meters per second.  This is a blessing and a curse.  This means top speed is limited when carrying cargo but it is also used to easily deploy the carried cargo without a huge cargo door and all the problems involved with that.
 
 Variants
 -----
