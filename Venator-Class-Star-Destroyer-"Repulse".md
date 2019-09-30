@@ -193,7 +193,11 @@ Variants
 
 77 - Flying model pre-fitting out
 
-187 - Release model with prefab base and mobile howitzer as cargo
+187 - Pre-refit model with prefab base and mobile howitzer as cargo
 
-188 - Release model without cargo
+188 - Pre-refit model without cargo
+
+228 - KDY "Block A" refit model with prefab base and mobile howitzer as cargo
+
+229 - KDY "Block A" refit model without cargo
 
