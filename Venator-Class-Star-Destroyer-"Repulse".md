@@ -49,7 +49,7 @@ holotheater with box seats
 2 engineering wings  
 engineering offices  
 engine control room  
-hangar control room  
+launch control room  
 hangar for 36 xwing size fighters and more  
 1 forward cargo door  
 2 side cargo doors and associated airlocks  
