@@ -1,4 +1,4 @@
-This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  167000+ blocks.  20 decks.  Room for at least hundreds of individuals.
+This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  167000+ blocks.  21 decks.  Room for at least hundreds of individuals.
 
 Description
 -----    
@@ -76,25 +76,26 @@ main reactor
 Ship Plan - rooms by entrance deck
 ----- 
 deck 1 - Bridge/Aerospace Control Tower  
-deck 2 - Astrometrics/Commanding Officer's Bedroom  
-deck 3 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations  
-deck 4 - Security Checkpoint/Officer's Lounge  
-deck 5 - Officer's Quarters  
-deck 6 - VIP lounge/Box Seats  
-deck 7 - VIP quarters/Holotheater/Hazardous Storage  
-deck 8 - Armory/Shooting Range/Halls of the Jedi/Network Operations Center  
-deck 9 - Guest Quarters  
-deck 10 - Computer Core  
-deck 11 - Machine shops  
-deck 12 - Hydroponics/Civilian Evacuation Shelters/Non-Hazardous Storage  
-deck 13 - Science Labs/Bathroom  
-deck 14 - Data Library  
-deck 15 - Sickbay  
-deck 16 - Cargo Control/Engineering Offices  
-deck 17 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
-deck 18 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
-deck 19 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
-deck 20 - Missile Access/Basketball Courts/Shuttle Bays/Cannon Access/Engine Control
+deck 2 - Bridge Officers Quarters and Lounge  
+deck 3 - Astrometrics/Commanding Officer's Bedroom  
+deck 4 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations  
+deck 5 - Security Checkpoint/Aerospace Officer's Lounge  
+deck 6 - Aerospace Officer's Quarters  
+deck 7 - VIP lounge/Box Seats  
+deck 8 - VIP quarters/Holotheater/Hazardous Storage  
+deck 9 - Armory/Shooting Range/Halls of the Jedi/Network Operations Center  
+deck 10 - Guest Quarters  
+deck 11 - Computer Core  
+deck 12 - Machine shops  
+deck 13 - Hydroponics/Civilian Evacuation Shelters/Non-Hazardous Storage  
+deck 14 - Science Labs/Bathroom  
+deck 15 - Data Library  
+deck 16 - Sickbay  
+deck 17 - Cargo Control/Engineering Offices  
+deck 18 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
+deck 19 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
+deck 20 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
+deck 21 - Missile Access/Basketball Courts/Shuttle Bays/Cannon Access/Engine Control
 
 Evacuation Procedure - from ship top to bottom
 -----
