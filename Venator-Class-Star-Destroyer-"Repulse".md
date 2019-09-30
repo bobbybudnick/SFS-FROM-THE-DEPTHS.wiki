@@ -43,8 +43,8 @@ machine shops
 hydroponics labs  
 science labs  
 1 large 50x200 cargo area  
-2 medium 50x100  cargo areas  
-4 small 50x50 cargo areas  
+2 medium 50x100 cargo areas  
+5 small 50x50 cargo areas  
 holotheater with box seats  
 2 engineering wings  
 engineering offices  
