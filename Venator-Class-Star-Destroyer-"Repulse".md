@@ -32,7 +32,7 @@ twin secret passages
 sickbay  
 armory  
 shooting range  
-commanding officer's suites  
+commanding officer suites  
 3 turbolifts  
 crew quarters and lounge  
 aerospace officer quarters and lounge  
@@ -62,10 +62,10 @@ combat information center
 combat operations center  
 galley  
 crew mess  
-officer's mess  
-commanding officer's mess  
-pilot's ready room  
-pilot's staging room  
+officer mess  
+commanding officer mess  
+pilot ready room  
+pilot staging room  
 ship operations  
 5 bathrooms  
 2 food coolers  
@@ -77,7 +77,10 @@ main reactor
 4 escape pod bays  
 computer core  
 network operations center  
-data library
+data library  
+catapult launcher and ship edge launcher  
+warning light in cargo bay when forward door is open  
+blast door for data library when shields are up
 
 Ship Plan - rooms by entrance deck
 ----- 
