@@ -78,21 +78,23 @@ Ship Plan - rooms by entrance deck
 deck 1 - Bridge/Aerospace Control Tower  
 deck 2 - Astrometrics/Commanding Officer's Bedroom  
 deck 3 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations  
-deck 4 - Security Checkpoint/Officer's Lounge/Main Turbolifts(top)  
+deck 4 - Security Checkpoint/Officer's Lounge  
 deck 5 - Officer's Quarters  
 deck 6 - VIP lounge/Box Seats  
 deck 7 - VIP quarters/Holotheater/Hazardous Storage  
-deck 8 - Armory/Shooting Range/Halls of the Jedi  
-deck 9 - Guest Quarters/Auxiliary Turbolift(top)  
-deck 10 - Machine shops  
-deck 11 - Hydroponics/Civilian Evacuation Shelters/Non-Hazardous Storage  
-deck 12 - Science Labs/Bathroom  
-deck 13 - Sickbay  
-deck 14 - Cargo Control/Engineering Offices  
-deck 15 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
-deck 16 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
-deck 17 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
-deck 18 - Missile Access/Basketball Courts/Shuttle Bays/Cannon Access/Engine Control
+deck 8 - Armory/Shooting Range/Halls of the Jedi/Network Operations Center  
+deck 9 - Guest Quarters  
+deck 10 - Computer Core  
+deck 11 - Machine shops  
+deck 12 - Hydroponics/Civilian Evacuation Shelters/Non-Hazardous Storage  
+deck 13 - Science Labs/Bathroom  
+deck 14 - Data Library  
+deck 15 - Sickbay  
+deck 16 - Cargo Control/Engineering Offices  
+deck 17 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
+deck 18 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
+deck 19 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
+deck 20 - Missile Access/Basketball Courts/Shuttle Bays/Cannon Access/Engine Control
 
 Evacuation Procedure - from ship top to bottom
 -----
@@ -152,6 +154,21 @@ that they can be stowed away into the ship when not needed.  The problem with th
 is there is no good way for the currently long laser barrels to be stowed away.  It 
 is tough to reconcile the canon ship's ability to do orbital bombardment when it's 
 barrels are so short.
+
+Proportions  
+Several pictures of the Venator class show a shorter flight deck and generally more bulk underneath.  "Redeemer" is depicted this way.  "Repulse" was designed flat on the bottom so naturally it is designed more like the movie versions with less bulk on the bottom and a longer flight deck.
+
+Game Quirks
+-----
+
+Ship Damage  
+The ship will often take damage upon loading the craft file.  This is a major failing of the game.  It is caused by the tractor beam having a slight delay upon taking possession of an internally stored subvehicle.  It moves out of position in the opening milliseconds and crashes into the mothership.
+
+Game Slowness
+The ship should take 1 to 5 minutes to load.  The framerate will be very low at first.  After about one minute the physics calculations catch up and you should see a noticeable speed improvement.
+
+Ship Cargo
+Ship cargo tends to outrun the ability for the tractor beam to hold it in place over 30 meters per second.  This is a blessing and a curse.  This means top speed is limited when carrying cargo but it is also used to easy deploy the carried cargo without a huge cargo door and all the problems involved with that.
 
 Variants
 -----
