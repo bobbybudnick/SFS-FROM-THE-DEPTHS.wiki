@@ -80,7 +80,8 @@ network operations center
 data library  
 catapult launcher and ship edge launcher  
 warning light in cargo bay when forward door is open  
-blast door for data library when shields are up
+blast door for data library when shields are up  
+aerial cargo drop system
 
 Ship Plan - rooms by entrance deck
 ----- 
