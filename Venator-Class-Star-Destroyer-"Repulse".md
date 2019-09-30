@@ -34,7 +34,9 @@ armory
 shooting range  
 commanding officer's suites  
 3 turbolifts  
-quarters for all staff  
+crew quarters and lounge  
+aerospace officer quarters and lounge  
+bridge officer quarters and lounge  
 guest quarters  
 vip quarters  
 machine shops  
@@ -65,13 +67,17 @@ commanding officer's mess
 pilot's ready room  
 pilot's staging room  
 ship operations  
-3 bathrooms  
+5 bathrooms  
 2 food coolers  
 2 ammo storage  
 2 item storage  
 spare parts storage  
 main reactor  
-2 astrometrics rooms
+2 astrometrics rooms  
+4 escape pod bays  
+computer core  
+network operations center  
+data library
 
 Ship Plan - rooms by entrance deck
 ----- 
