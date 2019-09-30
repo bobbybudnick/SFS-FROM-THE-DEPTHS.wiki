@@ -152,11 +152,14 @@ Engine nacelle area
 This area should be much more thick leading out to the engine nozzles.  I used 
 the largest piece available which was the machinery decoration.  This allows the 
 shape of the large round ion engines to blend in with an albeit smaller size.
+Additionally if blocks were used to create a larger engine fairing they would hang
+lower than the rest of the ship.  If the fairings and engines were raised the 
+center of thrust would no longer be within the center of mass.
 
 Wing shape  
-The wings should be more smooth.  Because the bottom of the ship is cut in half
-there needs to be more room for taller cargo.  A bulge was added to the wings to allow
-for that.
+The wings should be more smooth.  Because the bottom of the ship is cut off
+there needs to be more room for taller cargo.  A bulge was added to the wings to 
+allow for that.
  
 Turbolaser mount height  
 The turbolasers should be tucked into the hull.  Because of the shape of the
