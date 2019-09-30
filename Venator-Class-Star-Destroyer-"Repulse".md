@@ -156,7 +156,7 @@ is tough to reconcile the canon ship's ability to do orbital bombardment when it
 barrels are so short.
 
 Proportions  
-Several pictures of the Venator class show a shorter flight deck and generally more bulk underneath.  "Redeemer" is depicted this way.  "Repulse" was designed flat on the bottom so naturally it is designed more like the movie versions with less bulk on the bottom and a longer flight deck.
+Several pictures of the Venator class show a shorter flight deck and generally more bulk underneath.  "Redeemer" is depicted this way.  "Repulse" was designed flat on the bottom so naturally it is depicted more like the movie versions with less bulk on the bottom and a longer flight deck.
 
 Game Quirks
 -----
@@ -164,10 +164,10 @@ Game Quirks
 Ship Damage  
 The ship will often take damage upon loading the craft file.  This is a major failing of the game.  It is caused by the tractor beam having a slight delay upon taking possession of an internally stored subvehicle.  It moves out of position in the opening milliseconds and crashes into the mothership.
 
-Game Slowness
+Game Slowness  
 The ship should take 1 to 5 minutes to load.  The framerate will be very low at first.  After about one minute the physics calculations catch up and you should see a noticeable speed improvement.
 
-Ship Cargo
+Ship Cargo  
 Ship cargo tends to outrun the ability for the tractor beam to hold it in place over 30 meters per second.  This is a blessing and a curse.  This means top speed is limited when carrying cargo but it is also used to easy deploy the carried cargo without a huge cargo door and all the problems involved with that.
 
 Variants
