@@ -37,8 +37,8 @@ commanding officer suites
 crew quarters and lounge  
 aerospace officer quarters and lounge  
 bridge officer quarters and lounge  
+vip quarters and lounge  
 guest quarters  
-vip quarters  
 machine shops  
 hydroponics labs  
 science labs  
