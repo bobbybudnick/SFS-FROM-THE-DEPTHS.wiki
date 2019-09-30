@@ -75,6 +75,7 @@ spare parts storage
 main reactor  
 2 astrometrics rooms  
 4 escape pod bays  
+hypermatter generator  
 computer core  
 network operations center  
 data library  
