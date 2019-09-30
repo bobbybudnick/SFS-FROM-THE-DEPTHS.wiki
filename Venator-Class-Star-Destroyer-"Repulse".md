@@ -82,7 +82,8 @@ data library
 catapult launcher and ship edge launcher  
 warning light in cargo bay when forward door is open  
 blast door for data library when shields are up  
-aerial cargo drop system
+aerial cargo drop system  
+automated popup particle cannon and control logic
 
 Ship Plan - rooms by entrance deck
 ----- 
