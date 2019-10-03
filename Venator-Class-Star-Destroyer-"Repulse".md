@@ -1,4 +1,4 @@
-This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  167000+ blocks.  21 decks.  Room for at least hundreds of individuals.
+This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  173000+ blocks.  209 rooms.  25 decks.  Room for at least hundreds of individuals.
 
 Description
 -----    
@@ -79,6 +79,14 @@ hypermatter generator
 computer core  
 network operations center  
 data library  
+2 conference rooms  
+main spaceport terminal  
+2 satellite spaceport terminals  
+4 space tsa offices  
+2 science offices  
+international promenade  
+4 civilian evacuation shelters  
+2 crew evacuation shelters  
 catapult launcher and ship edge launcher  
 warning light in cargo bay when forward door is open  
 blast door for data library when shields are up  
@@ -88,26 +96,30 @@ automated popup particle cannon and control logic
 Ship Plan - rooms by entrance deck
 ----- 
 deck 1 - Bridge/Aerospace Control Tower  
-deck 2 - Bridge Officers Quarters and Lounge  
-deck 3 - Astrometrics/Commanding Officer's Bedroom  
-deck 4 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations  
-deck 5 - Security Checkpoint/Aerospace Officer's Lounge  
-deck 6 - Aerospace Officer's Quarters  
-deck 7 - VIP lounge/Box Seats  
-deck 8 - VIP quarters/Holotheater/Hazardous Storage  
-deck 9 - Armory/Shooting Range/Halls of the Jedi/Network Operations Center  
-deck 10 - Guest Quarters  
-deck 11 - Computer Core  
-deck 12 - Machine shops  
-deck 13 - Hydroponics/Civilian Evacuation Shelters/Non-Hazardous Storage  
-deck 14 - Science Labs/Bathroom  
-deck 15 - Data Library  
-deck 16 - Sickbay  
-deck 17 - Cargo Control/Engineering Offices  
-deck 18 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
-deck 19 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
-deck 20 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
-deck 21 - Missile Access/Basketball Courts/Shuttle Bays/Cannon Access/Engine Control
+deck 2 - Conference Rooms  
+deck 3 - Auxiliary Life Support
+deck 4 - Bridge Officers Suites  
+deck 5 - Astrometrics/Commanding Officer's Bedroom  
+deck 6 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations  
+deck 7 - Security Checkpoint/Aerospace Officer's Lounge/Civilian Evacuation Shelters  
+deck 8 - Aerospace Officer's Quarters  
+deck 9 - VIP lounge/Box Seats  
+deck 10 - VIP quarters/Holotheater/Hazardous Storage  
+deck 11 - Armory/Shooting Range/Halls of the Jedi/Network Operations Center  
+deck 12 - Guest Quarters  
+deck 13 - Computer Core  
+deck 14 - Machine shops  
+deck 15 - Bar and Club  
+deck 16 - Hydroponics/Crew Evacuation Shelters/Non-Hazardous Storage/Promenade  
+deck 17 - Science Labs/Bathroom/Main Terminal  
+deck 18 - Data Library  
+deck 19 - Sickbay  
+deck 20 - Cargo Control 1 and 2/Engineering Offices  
+deck 21 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
+deck 22 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
+deck 23 - Cargo Control 3 and 4  
+deck 24 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
+deck 25 - Missile Access/Courts/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
 
 Evacuation Procedure - from ship top to bottom
 -----
