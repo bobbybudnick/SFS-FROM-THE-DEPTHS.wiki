@@ -10,4 +10,4 @@ Weapons:
 
 Variants:  
 
-25 - Standard version for piloted or automated control
+25 - Standard version for piloted or AI flight.  AI is off by default.
