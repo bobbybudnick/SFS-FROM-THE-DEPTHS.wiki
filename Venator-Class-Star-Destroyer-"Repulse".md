@@ -132,6 +132,22 @@ Middle Bottom - Multipurpose refuge bunkers along promenade
 
 Bottom - Crew closer to the hangar should move to the closest available vehicle
 
+KDY "Block A" Refit
+-----
+This refit covers:  
+Shielding added  
+Walkability improvements  
+Signage improvements  
+Bridge glass visibility improvements  
+The addition of a technology wing and systems  
+The addition of an engineering wing and systems  
+The addition of a terminal wing and systems  
+Shuttle Bay Expansion  
+Turbolift improvements  
+Connection between top and bottom improvements  
+Bridge strut upgrades including conference room/suites/aux life support  
+Science offices added
+
 Design Challenges
 ----- 
 
