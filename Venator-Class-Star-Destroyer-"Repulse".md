@@ -142,11 +142,12 @@ Bridge glass visibility improvements
 The addition of a technology wing and systems  
 The addition of an engineering wing and systems  
 The addition of a terminal wing and systems  
-Shuttle Bay Expansion  
+Shuttle Bay expansion  
 Turbolift improvements  
 Connection between top and bottom improvements  
 Bridge strut upgrades including conference room/suites/aux life support  
-Science offices added
+Science offices added  
+Flight control improvements
 
 Design Challenges
 ----- 
