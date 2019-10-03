@@ -147,7 +147,8 @@ Turbolift improvements
 Connection between top and bottom improvements  
 Bridge strut upgrades including conference room/suites/aux life support  
 Science offices added  
-Flight control improvements
+Flight control improvements  
+Additional hover thrusters added
 
 Design Challenges
 ----- 
