@@ -5,7 +5,7 @@ A shuttle for many versatile uses.  Made for diplomatic missions, dropship activ
 Star Wars Backstory: Sometimes flown by Rebels during the Early Rebellion.  Their Waterborne Proton Torpedoes were originally designed to attack underwater installations but have since proved their worth in space battles.  Jar-Jar approved.
 
 Weapons:  
-2 x "Negotiator" Defense Lasers
+2 x "Negotiator" Defense Lasers  
 2 x "Waterborne" Proton Torpedo Launcher
 
 Variants:  
