@@ -125,8 +125,10 @@ Evacuation Procedure - from ship top to bottom
 -----
 Top - 4 escape pods for bridge crew too far away from the hangar  
 
-Middle - Safe rooms high enough in the superstructure to avoid byproducts of hypermatter
+Middle Top - Safe rooms high enough in the superstructure to avoid byproducts of hypermatter
 reactor explosions and subsequent ship breakup  
+
+Middle Bottom - Multipurpose refuge bunkers along promenade
 
 Bottom - Crew closer to the hangar should move to the closest available vehicle
 
