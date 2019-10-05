@@ -1,5 +1,7 @@
 This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  173000+ blocks.  209 rooms.  25 decks.  Room for at least hundreds of individuals.
 
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-01_16%2034%2046.jpg)
+
 Description
 -----    
 "Flatbottom" Venator star ship variant designed for easier planetary landings.  Variously described as a Star Destroyer or Attack Cruiser.  More accurately it could be described as an LA (Landing Assault Ship) compared to a standard Venator as a BC (Battlecarrier). Slightly shorter for landing in uneven terrain.  These compromises save on many blocks and make the entire design a reality.  The ship retains it's name "Repulse" from the time of the Clone Wars.
