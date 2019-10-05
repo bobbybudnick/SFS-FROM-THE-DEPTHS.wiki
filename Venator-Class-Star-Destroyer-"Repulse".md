@@ -134,21 +134,63 @@ Bottom - Crew closer to the hangar should move to the closest available vehicle
 
 KDY "Block A" Refit
 -----
-This refit covers:  
-Shielding added  
+
+Minor:  
 Walkability improvements  
 Signage improvements  
-Bridge glass visibility improvements  
-The addition of a technology wing and systems  
-The addition of an engineering wing and systems  
-The addition of a terminal wing and systems  
-Shuttle Bay expansion  
-Turbolift improvements  
 Connection between top and bottom improvements  
-Bridge strut upgrades including conference room/suites/aux life support  
+Shielding added  
+Power and energy added  
+Additional hover thrusters added
+
+Major:  
+Partner Organization - Federated Systems Charity for Needy Engineering Departments  
+Faciliated the addition of an engineering wing and systems
+
+Partner Organization - Incom Technology Partnership Pilot  
+Lead labor on technology annex addition
+
+KDY "Block B" Refit
+-----
+
+Minor:    
+Further signage improvements  
 Science offices added  
 Flight control improvements  
-Additional hover thrusters added
+Shuttle bay expansion  
+International promenade fitted  
+Bridge strut upgrades including conference room/suites/aux life support  
+Bridge glass visibility improvements
+
+Major:
+Partner Organization - Alderaanian Aerospace Transport Incorporated Partnership  
+Handled construction of integrated spaceport
+
+KDY "Block C" Refit
+-----
+
+Minor:
+Further signage improvements  
+Turbolift improvements
+
+Major:
+Citadel Endostructure Project
+Extra cladding rooms added to support citadel district
+
+Hangar Garage Expansion Initiative
+Covers headquarters space for 6 squadrons
+
+Education Expansion: a Crew Contribution
+Education wings funded by crew
+
+Forward Battery Development Corporation
+Completed the needed work to add an extra forward gun battery
+
+Next Generation Endowment Fund
+Enabled the requisition of multiple holodeck spaces
+
+Sports Enhancement Program
+Donated by the commanding officer himelf
 
 Design Challenges
 ----- 
