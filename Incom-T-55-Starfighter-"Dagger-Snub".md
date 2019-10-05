@@ -1,5 +1,9 @@
 This vehicle is a small starfighter based on the X-Wing seen in Star Wars.  Complement 1.
 
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2045%2003.jpg)
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2046%2023.jpg)
+
 Capable of space and air operation and relatively easy to fly manually.  Includes repair droid.  Working s-foils enhance the laser field of fire.  Can fly fully autonomous with excellent firepower to size ratio.
 
 Could use a small proton torpedo launcher.  Also a hyperdrive would be useful for independent operation.
