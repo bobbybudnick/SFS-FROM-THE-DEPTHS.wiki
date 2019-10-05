@@ -341,9 +341,15 @@ The holotheater was enjoyed by the upper class and has special access to their s
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2027%2003.jpg)
 Palpatine insisted on a throne room type arrangement for the commanding officer's chambers
 
+
+***
+
+
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2026%2025.jpg)
 The central cavern reminiscent of a cruise ship
 
+
+***
 
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2025%2021.jpg)
