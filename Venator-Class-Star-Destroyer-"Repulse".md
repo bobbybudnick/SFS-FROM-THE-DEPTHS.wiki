@@ -22,7 +22,8 @@ Weapons
 Primary - 8 x heavy dual turbolaser cannons  
 Secondary - 1 x pop-up particle cannon "Burt"  
 Tertiary - 4 x heavy proton torpedo launchers  
-Quaternary - 40 x point defense lasers
+Quaternary - 40 x point defense lasers  
+Quinary - 2 x medium turbolaser cannons
 
 Features - open plan "cruise ship" design to save blocks
 -----
