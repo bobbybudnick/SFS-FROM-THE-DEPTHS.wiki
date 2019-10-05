@@ -160,6 +160,7 @@ Science offices added
 Flight control improvements  
 Shuttle bay expansion  
 International promenade fitted  
+Emergency shelter improvements  
 Bridge strut upgrades including conference room/suites/aux life support  
 Bridge glass visibility improvements
 
@@ -278,5 +279,5 @@ Variants
 
 252 - KDY "Block B" refit model with prefab base and mobile howitzer as cargo
 
-253 - KDY "Block B" redit model without cargo
+253 - KDY "Block B" refit model without cargo
 
