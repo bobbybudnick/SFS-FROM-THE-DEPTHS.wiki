@@ -1,5 +1,7 @@
 This vehicle is modeled after an Abrams Tank but is larger than even German WWII prototypes.  Complement 100-500.
 
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2043%2029.jpg)
+
 It is a land-mobile fortress and mobile gun.  It is not a tank and not intended to trade fire with larger vessels at close range.  Can intimidate smaller vehicles at close range.  Orbital class main battery.
 
 It could be redesigned as a front line unit by removing some of the more vulnerable cannon hardware and downsizing or it could be converted to use less volatile weapons such as a particle cannon or rail gun.
