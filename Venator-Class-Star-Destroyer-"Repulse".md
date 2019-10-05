@@ -25,7 +25,7 @@ Tertiary - 4 x heavy proton torpedo launchers
 Quaternary - 40 x point defense lasers  
 Quinary - 2 x medium turbolaser cannons
 
-Features - open plan "cruise ship" design to save blocks - "Block C" featured
+Features - open plan "cruise ship" design - "Block C" featured
 -----
 room to jog around the hangar bay  
 2 basketball courts  
