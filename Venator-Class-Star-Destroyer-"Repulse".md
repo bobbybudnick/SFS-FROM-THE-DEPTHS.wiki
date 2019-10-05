@@ -284,6 +284,66 @@ Variants
 Gallery
 -----
 
-![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_10%2044%2005.jpg)
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_10%2044%2005.jpg)  
 Carrying huge walking robots on the wings anime-style
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2016%2047.jpg)  
+A view from up high on deck 6 in the commanding officer's chambers all the way down to deck 25
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2018%2021.jpg)  
+The full length of the hangar deck.  "Block B" shown.
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2018%2057.jpg)  
+Deck 1 shown with ops below
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2020%2001.jpg)  
+"Replicant" base featured in cargo hold
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2020%2045.jpg)  
+"Lion of Babylon" mobile howitzer featured in cargo hold
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2021%2026.jpg)  
+Aft shot showing the many engines required to get the ship moving
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2023%2026.jpg)  
+An ominous dark star hangs in space
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2024%2012.jpg)  
+"Launch Control" inspired by a similar structure shown in artwork for the Enterprise-E shuttle bay
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2024%2049.jpg)  
+Sports venues are featured heavily
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2025%2004.jpg)  
+Originally Fitted with KDY industrial "Starlight 1" fusion reactor
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2038%2024.jpg)  
+Profile view
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2027%2043.jpg)  
+The holotheater was enjoyed by the upper class and has special access to their suites
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2027%2003.jpg)  
+Palpatine insisted on a throne room type arrangement for the commanding officer's chambers
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2026%2025.jpg)  
+The central cavern reminiscent of a cruise ship
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2025%2021.jpg)  
+Engine control is typically manned by droids doing the ship's dirty work
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-29_23%2011%2046.jpg)  
+Now fitted with KDY military "Blue Sun" hypermatter reactor
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-30_13%2037%2053.jpg)  
+Aerial acrobatics
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-30_16%2047%2010.jpg)  
+The drama of space
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-30_16%2048%2015.jpg)  
+Shields up!
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-30_16%2055%2005.jpg)
+A full look at the ship
 
