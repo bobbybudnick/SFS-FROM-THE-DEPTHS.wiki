@@ -281,3 +281,9 @@ Variants
 
 253 - KDY "Block B" refit model without cargo
 
+Gallery
+-----
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_10%2044%2005.jpg)
+Carrying huge walking robots on the wings anime-style
+
