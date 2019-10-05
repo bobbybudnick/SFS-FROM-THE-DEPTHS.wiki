@@ -1,5 +1,7 @@
 This vehicle is an escape pod as seen in many science fiction universes.  Complement 1-3.
 
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2048%2020.jpg)
+
 Only meant for short trips to and from the surface this vehicle is marginally flyable.  Can be stowed into a very small space.  Contains VTOL capability.
 
 Control system could use improvement.  Additionally an automated escape routine could be added.
