@@ -174,22 +174,22 @@ Further signage improvements
 Turbolift improvements
 
 Major:  
-Citadel Endostructure Project
+Citadel Endostructure Project  
 Extra cladding rooms added to support citadel district
 
-Hangar Garage Expansion Initiative
+Hangar Garage Expansion Initiative  
 Covers headquarters space for 6 squadrons
 
-Education Expansion: a Crew Contribution
+Education Expansion: a Crew Contribution  
 Education wings funded by crew
 
-Forward Battery Development Corporation
+Forward Battery Development Corporation  
 Completed the needed work to add an extra forward gun battery
 
-Next Generation Endowment Fund
+Next Generation Endowment Fund  
 Enabled the requisition of multiple holodeck spaces
 
-Sports Enhancement Program
+Sports Enhancement Program  
 Donated by the commanding officer himelf
 
 Design Challenges
