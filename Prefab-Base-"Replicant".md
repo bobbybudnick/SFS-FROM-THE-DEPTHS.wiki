@@ -1,5 +1,7 @@
 This vehicle is all original and was not meant to resemble any particular thing.  Perhaps a smaller rebel base not seen in the movies.  Complement 25-100.
 
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_18%2025%2032.jpg)
+
 A medium sized frontier airbase with 2 designs.  The first is designed as a fixed installation and includes a starship docking tower and enhanced command and control.  The second is designed to fit in the cargo hold of a Star Destroyer and has an automatic parachute drop system.  The base weapons are generally designed for self defense and relies more on it's fighters to project power.
 
 More armor could be used in critical areas.  Additionally ground vehicles such as hover speeders could enhance this base.
