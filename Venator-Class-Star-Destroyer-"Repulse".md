@@ -122,7 +122,7 @@ deck 23 - Cargo Control 3 and 4
 deck 24 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
 deck 25 - Missile Access/Courts/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
 
-Evacuation Procedure - from top to bottom - "Block C" featured
+Evacuation Procedure - top to bottom - "Block C" featured
 -----
 Top - 4 escape pods for bridge crew too far away from the hangar  
 
