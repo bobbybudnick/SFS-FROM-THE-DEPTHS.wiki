@@ -29,72 +29,72 @@ Quinary - 2 x medium turbolaser cannons
 
 Features - open plan "cruise ship" design - "Block C" featured
 -----
-room to jog around the hangar bay  
+Room to jog around the hangar bay  
 2 basketball courts  
-twin secret passages  
-sickbay  
-armory  
-shooting range  
-commanding officer suites  
+Twin secret passages  
+Sickbay  
+Armory  
+Shooting range  
+Commanding officer suites  
 3 turbolifts  
-crew quarters and lounge  
-aerospace officer quarters and lounge  
-bridge officer quarters and lounge  
-vip quarters and lounge  
-guest quarters  
-machine shops  
-hydroponics labs  
-science labs  
+Crew quarters and lounge  
+Aerospace officer quarters and lounge  
+Bridge officer quarters and lounge  
+Vip quarters and lounge  
+Guest quarters  
+Machine shops  
+Hydroponics labs  
+Science labs  
 1 large 50x200 cargo area  
 2 medium 50x100 cargo areas  
 5 small 50x50 cargo areas  
-holotheater with box seats  
+Holotheater with box seats  
 2 engineering wings  
-engineering offices  
-engine control room  
-launch control room  
-hangar for 36 xwing size fighters and more  
+Engineering offices  
+Engine control room  
+Launch control room  
+Hangar for 36 xwing size fighters and more  
 1 forward cargo door  
 2 side cargo doors and associated airlocks  
 2 shuttle bays and associated airlocks  
 1 top cargo door  
-security office  
-brig  
-security checkpoint  
-combat information center  
-combat operations center  
-galley  
-crew mess  
-officer mess  
-commanding officer mess  
-pilot ready room  
-pilot staging room  
-ship operations  
+Security office  
+Brig  
+Security checkpoint  
+Combat information center  
+Combat operations center  
+Galley  
+Crew mess  
+Officer mess  
+Commanding officer mess  
+Pilot ready room  
+Pilot staging room  
+Ship operations  
 5 bathrooms  
 2 food coolers  
 2 ammo storage  
 2 item storage  
-spare parts storage  
-main reactor  
+Spare parts storage  
+Main reactor  
 2 astrometrics rooms  
 4 escape pod bays  
-hypermatter generator  
-computer core  
-network operations center  
-data library  
+Hypermatter generator  
+Computer core  
+Network operations center  
+Data library  
 2 conference rooms  
-main spaceport terminal  
+Main spaceport terminal  
 2 satellite spaceport terminals  
 4 space tsa offices  
 2 science offices  
-international promenade  
+International promenade  
 4 civilian evacuation shelters  
 2 crew evacuation shelters  
-catapult launcher and ship edge launcher  
-warning light in cargo bay when forward door is open  
-blast door for data library when shields are up  
-aerial cargo drop system  
-automated popup particle cannon and control logic
+Catapult launcher and ship edge launcher  
+Warning light in cargo bay when forward door is open  
+Blast door for data library when shields are up  
+Aerial cargo drop system  
+Automated popup particle cannon and control logic
 
 Ship Plan - rooms by entrance deck - "Block C" featured
 ----- 
@@ -167,7 +167,7 @@ Bridge strut upgrades including conference room/suites/aux life support
 Bridge glass visibility improvements
 
 Major:  
-Partner Organization - Alderaanian Aerospace Transport Incorporated Partnership  
+Partner Organization - Alderaanian Aerospace Transport Incorporated  
 Handled construction of integrated spaceport
 
 KDY "Block C" Refit
