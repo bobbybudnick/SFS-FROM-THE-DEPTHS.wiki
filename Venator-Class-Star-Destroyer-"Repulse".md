@@ -153,7 +153,7 @@ Lead labor on technology annex addition
 KDY "Block B" Refit
 -----
 
-Minor:    
+Minor:  
 Further signage improvements  
 Science offices added  
 Flight control improvements  
@@ -162,18 +162,18 @@ International promenade fitted
 Bridge strut upgrades including conference room/suites/aux life support  
 Bridge glass visibility improvements
 
-Major:
+Major:  
 Partner Organization - Alderaanian Aerospace Transport Incorporated Partnership  
 Handled construction of integrated spaceport
 
 KDY "Block C" Refit
 -----
 
-Minor:
+Minor:  
 Further signage improvements  
 Turbolift improvements
 
-Major:
+Major:  
 Citadel Endostructure Project
 Extra cladding rooms added to support citadel district
 
