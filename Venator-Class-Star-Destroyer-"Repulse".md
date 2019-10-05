@@ -17,7 +17,7 @@ The Balance of Power
 I do not play online so I did not want to keep this myself.  This release should in no way mean that I think the included vehicles in the game should be more powerful.  I also think that ships like this should not be used in
 multiplayer lest they cause an arms race.  Remember as Guinan says "this is not a ship of war it's a ship of peace".  With that said we will continue on to the next section...
 
-Weapons
+Weapons - "Block C" featured
 -----
 Primary - 8 x heavy dual turbolaser cannons  
 Secondary - 1 x pop-up particle cannon "Burt"  
@@ -25,7 +25,7 @@ Tertiary - 4 x heavy proton torpedo launchers
 Quaternary - 40 x point defense lasers  
 Quinary - 2 x medium turbolaser cannons
 
-Features - open plan "cruise ship" design to save blocks
+Features - open plan "cruise ship" design to save blocks - "Block C" featured
 -----
 room to jog around the hangar bay  
 2 basketball courts  
@@ -94,7 +94,7 @@ blast door for data library when shields are up
 aerial cargo drop system  
 automated popup particle cannon and control logic
 
-Ship Plan - rooms by entrance deck
+Ship Plan - rooms by entrance deck - "Block C" featured
 ----- 
 deck 1 - Bridge/Aerospace Control Tower  
 deck 2 - Conference Rooms  
@@ -122,7 +122,7 @@ deck 23 - Cargo Control 3 and 4
 deck 24 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
 deck 25 - Missile Access/Courts/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
 
-Evacuation Procedure - from ship top to bottom
+Evacuation Procedure - from ship top to bottom - "Block C" featured
 -----
 Top - 4 escape pods for bridge crew too far away from the hangar  
 
@@ -275,4 +275,8 @@ Variants
 228 - KDY "Block A" refit model with prefab base and mobile howitzer as cargo
 
 229 - KDY "Block A" refit model without cargo
+
+252 - KDY "Block B" refit model with prefab base and mobile howitzer as cargo
+
+253 - KDY "Block B" redit model without cargo
 
