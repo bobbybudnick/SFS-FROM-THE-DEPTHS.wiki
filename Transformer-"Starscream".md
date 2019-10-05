@@ -1,5 +1,7 @@
 This vehicle is modeled after the fighters from Robotech, Starscream from the Transformers universe, and the Power Ranger "Zords".  Complement 1-10.
 
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_10%2045%2007.jpg)
+
 It transforms from a space destroyer escort into a skyscraper sized bipedal walking robot.  Missiles and lasers function in both modes.  Dual control stations for destroyer and walker modes.  Heavily shielded.  Full leg gait and walker stability system.  Limited submarine and surface maneuvering capability means it can operate in every possible realm.
 
 Arm joints could be added to improve the looks.  Additionally, the head area could be redesigned to more resemble a human face.
