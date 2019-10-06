@@ -1,4 +1,4 @@
-This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  173000+ blocks.  209 rooms.  25 decks.  Room for at least hundreds of individuals.
+This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  185000+ blocks.  297 rooms.  25 decks.  Room for at least hundreds of individuals.
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-01_16%2034%2046.jpg)
 
