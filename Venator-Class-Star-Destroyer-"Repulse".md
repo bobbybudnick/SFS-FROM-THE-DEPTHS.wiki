@@ -30,7 +30,10 @@ Quinary - 2 x medium turbolaser cannons
 Features - open plan "cruise ship" design - "Block C" featured
 -----
 Room to jog around the hangar bay  
+Multiple cargo areas of different sizes  
 2 basketball courts  
+2 tennis courts  
+2 fighting rings  
 Twin secret passages  
 Sickbay  
 Armory  
@@ -45,9 +48,6 @@ Guest quarters
 Machine shops  
 Hydroponics labs  
 Science labs  
-1 large 50x200 cargo area  
-2 medium 50x100 cargo areas  
-5 small 50x50 cargo areas  
 Holotheater with box seats  
 2 engineering wings  
 Engineering offices  
@@ -58,11 +58,11 @@ Hangar for 36 xwing size fighters and more
 2 side cargo doors and associated airlocks  
 2 shuttle bays and associated airlocks  
 1 top cargo door  
-Security office  
+Security Office  
 Brig  
-Security checkpoint  
-Combat information center  
-Combat operations center  
+Security Checkpoint  
+Combat Information Center  
+Combat Operations Center  
 Galley  
 Crew mess  
 Officer mess  
@@ -70,7 +70,7 @@ Commanding officer mess
 Pilot ready room  
 Pilot staging room  
 Ship operations  
-5 bathrooms  
+10 bathrooms  
 2 food coolers  
 2 ammo storage  
 2 item storage  
@@ -79,17 +79,35 @@ Main reactor
 2 astrometrics rooms  
 4 escape pod bays  
 Hypermatter generator  
-Computer core  
-Network operations center  
-Data library  
+Computer Core  
+Network Operations Center  
+Data Library  
 2 conference rooms  
 Main spaceport terminal  
 2 satellite spaceport terminals  
-4 space tsa offices  
+4 space TSA offices  
 2 science offices  
-International promenade  
+International Promenade  
 4 civilian evacuation shelters  
 2 crew evacuation shelters  
+2 Clinton Closet fallout shelters  
+Ten Forward bar  
+Aries bar and club  
+Bureau of Bureaucracy  
+Subspace Communication Room  
+2 staterooms  
+Symmetry Square  
+Office of Naval Systems Design  
+Office of Combat Intelligence  
+Office of The Diplomatic Guard  
+House of The Diplomatic Guard  
+Primary School  
+Marine Training Center  
+Shuttle School  
+Fighter Weapons School  
+5 holodecks  
+Holodeck Maintenance and Programming  
+Skywalk  
 Catapult launcher and ship edge launcher  
 Warning light in cargo bay when forward door is open  
 Blast door for data library when shields are up  
@@ -194,7 +212,10 @@ Next Generation Endowment Fund
 Enabled the requisition of multiple holodeck spaces
 
 Sports Enhancement Program  
-Donated by the commanding officer himelf
+Donated by the commanding officer himself
+
+Ship Beautification Design Challenge  
+Students from the new school designed a relaxing luxury area
 
 Design Challenges
 ----- 
