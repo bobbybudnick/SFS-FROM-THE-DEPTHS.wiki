@@ -309,6 +309,10 @@ Variants
 
 253 - KDY "Block B" refit model without cargo
 
+295 - KDY "Block C" refit model with prefab base and mobile howitzer as cargo
+
+296 - KDY "Block C" refit model without cargo
+
 Gallery
 -----
 
