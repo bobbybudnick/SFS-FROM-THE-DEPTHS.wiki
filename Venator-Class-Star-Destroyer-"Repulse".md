@@ -134,8 +134,8 @@ deck 15 - Machine shops
 deck 16 - Aries Bar and Club  
 deck 17 - Hydroponics/Crew Evacuation Shelters/Non-Hazardous Storage/Promenade  
 deck 18 - Science Labs/Bathroom/Main Terminal  
-deck 19 - Data Library 
-deck 20 - Bureau of Bureaucracy 
+deck 19 - Data Library  
+deck 20 - Bureau of Bureaucracy  
 deck 21 - Sickbay  
 deck 22 - Cargo Control 1 and 2/Engineering Offices  
 deck 23 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
