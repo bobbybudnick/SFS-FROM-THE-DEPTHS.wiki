@@ -1,4 +1,4 @@
-This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  185000+ blocks.  297 rooms.  25 decks.  Room for at least hundreds of individuals.
+This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  185000+ blocks.  297 rooms.  29 decks.  Room for at least hundreds of individuals.
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-01_16%2034%2046.jpg)
 
@@ -124,23 +124,27 @@ deck 5 - Astrometrics/Commanding Officer's Bedroom
 deck 6 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations  
 deck 7 - Security Checkpoint/Aerospace Officer's Lounge/Civilian Evacuation Shelters  
 deck 8 - Aerospace Officer's Quarters  
-deck 9 - VIP lounge/Box Seats  
+deck 9 - VIP lounge/Box Seats/Skyway/Holo Maintenance/Holodecks 1 and 2  
 deck 10 - VIP quarters/Holotheater/Hazardous Storage  
 deck 11 - Armory/Shooting Range/Halls of the Jedi/Network Operations Center  
-deck 12 - Guest Quarters  
-deck 13 - Computer Core  
-deck 14 - Machine shops  
-deck 15 - Bar and Club  
-deck 16 - Hydroponics/Crew Evacuation Shelters/Non-Hazardous Storage/Promenade  
-deck 17 - Science Labs/Bathroom/Main Terminal  
-deck 18 - Data Library  
-deck 19 - Sickbay  
-deck 20 - Cargo Control 1 and 2/Engineering Offices  
-deck 21 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
-deck 22 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
-deck 23 - Cargo Control 3 and 4  
-deck 24 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
-deck 25 - Missile Access/Courts/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
+deck 12 - Personal Holodecks 1, 2 and 3  
+deck 13 - Guest Quarters  
+deck 14 - Computer Core  
+deck 15 - Machine shops  
+deck 16 - Aries Bar and Club  
+deck 17 - Hydroponics/Crew Evacuation Shelters/Non-Hazardous Storage/Promenade  
+deck 18 - Science Labs/Bathroom/Main Terminal  
+deck 19 - Data Library 
+deck 20 - Bureau of Bureaucracy 
+deck 21 - Sickbay  
+deck 22 - Cargo Control 1 and 2/Engineering Offices  
+deck 23 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
+deck 24 (continued) - ONSD/OCI/DG Office/DG Guardhouse/Ten Forward/Fallout shelters  
+deck 25 - Primary School/Marine Training Center/Shuttle School/Fighter Weapons School  
+deck 26 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
+deck 27 - Cargo Control 3 and 4  
+deck 28 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
+deck 29 - Missile Access/Courts/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
 
 Evacuation Procedure - top to bottom - "Block C" featured
 -----
