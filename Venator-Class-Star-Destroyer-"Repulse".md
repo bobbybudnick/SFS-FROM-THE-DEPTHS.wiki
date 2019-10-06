@@ -61,6 +61,7 @@ Hangar for 36 xwing size fighters and more
 Security Office  
 Brig  
 Security Checkpoint  
+2 Security Stations  
 Combat Information Center  
 Combat Operations Center  
 Galley  
@@ -133,7 +134,7 @@ deck 14 - Computer Core
 deck 15 - Machine shops  
 deck 16 - Aries Bar and Club  
 deck 17 - Hydroponics/Crew Evacuation Shelters/Non-Hazardous Storage/Promenade  
-deck 18 - Science Labs/Bathroom/Main Terminal  
+deck 18 - Science Labs/Science Offices/Bathroom/Security Stations/Main Terminal  
 deck 19 - Data Library  
 deck 20 - Bureau of Bureaucracy  
 deck 21 - Sickbay  
