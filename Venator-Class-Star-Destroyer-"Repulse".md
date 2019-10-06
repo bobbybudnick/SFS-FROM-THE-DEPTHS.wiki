@@ -198,7 +198,8 @@ KDY "Block C" Refit
 
 Minor:  
 Further signage improvements  
-Turbolift improvements
+Turbolift improvements  
+Security Stations added
 
 Major:  
 Citadel Endostructure Project  
