@@ -1,4 +1,4 @@
-This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  185000+ blocks.  297 rooms.  29 decks.  Room for at least hundreds of individuals.
+This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  185000+ blocks.  301 rooms.  29 decks.  Room for at least hundreds of individuals.
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-01_16%2034%2046.jpg)
 
@@ -109,6 +109,8 @@ Fighter Weapons School
 5 holodecks  
 Holodeck Maintenance and Programming  
 Skywalk  
+2 Upper Science Labs  
+2 Tower Vestibule Security Posts  
 Catapult launcher and ship edge launcher  
 Warning light in cargo bay when forward door is open  
 Blast door for data library when shields are up  
@@ -121,8 +123,8 @@ deck 1 - Bridge/Aerospace Control Tower
 deck 2 - Conference Rooms  
 deck 3 - Auxiliary Life Support
 deck 4 - Bridge Officers Suites  
-deck 5 - Astrometrics/Commanding Officer's Bedroom  
-deck 6 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations  
+deck 5 - Astrometrics/Commanding Officer's Bedroom/Upper Science Labs  
+deck 6 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations/Tower Security Posts  
 deck 7 - Security Checkpoint/Aerospace Officer's Lounge/Civilian Evacuation Shelters  
 deck 8 - Aerospace Officer's Quarters  
 deck 9 - VIP lounge/Box Seats/Skyway/Holo Maintenance/Holodecks 1 and 2  
