@@ -327,6 +327,11 @@ A full look at the ship
 
 ***
 
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-07_12%2009%2021.jpg)
+"Block C" with canonical forward medium turbolasers
+
+
+***
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2038%2024.jpg)
 Profile view
@@ -392,8 +397,13 @@ A view from up high on deck 6 in the commanding officer's chambers all the way d
 
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2018%2021.jpg)
-The full length of the hangar deck.  "Block B" shown.
+The full length of the hangar deck with "Block B" shown
 
+
+***
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-07_12%2011%2037.jpg)
+The improved hangar deck of "Block C"
 
 ***
 
