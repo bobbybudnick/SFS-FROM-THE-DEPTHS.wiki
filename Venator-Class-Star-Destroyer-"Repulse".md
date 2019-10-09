@@ -409,7 +409,7 @@ The improved hangar deck of "Block C"
 
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2020%2001.jpg)
-"Replicant" base featured in cargo hold
+"Spectre" base featured in cargo hold
 
 
 ***
