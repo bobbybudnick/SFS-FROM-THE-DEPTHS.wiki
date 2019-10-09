@@ -158,7 +158,7 @@ reactor explosions and subsequent ship breakup
 
 Residential District - Multipurpose refuge bunkers along promenade
 
-D'elegance District - 2 Clinton closet fallout shelters are available
+Technology/Citadel/D'elegance Districts - 2 Clinton closet fallout shelters are available
 
 Hangar/Cargo/Engineering Districts - Crew should move to the closest available vehicle
 
