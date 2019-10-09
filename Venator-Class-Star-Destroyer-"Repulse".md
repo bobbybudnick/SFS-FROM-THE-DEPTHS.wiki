@@ -149,16 +149,18 @@ deck 27 - Cargo Control 3 and 4
 deck 28 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
 deck 29 - Missile Access/Courts/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
 
-Evacuation Procedure - top to bottom - "Block C" featured
+Ship Sections and Evacuation Procedure - "Block C" featured
 -----
-Top - 4 escape pods for bridge crew too far away from the hangar  
+Tower District - 4 escape pods for bridge crew too far away from the hangar
 
-Middle Top - Safe rooms high enough in the superstructure to avoid byproducts of hypermatter
-reactor explosions and subsequent ship breakup  
+Holo District - Safe rooms high enough in the superstructure to avoid byproducts of hypermatter
+reactor explosions and subsequent ship breakup
 
-Middle Bottom - Multipurpose refuge bunkers along promenade
+Residential District - Multipurpose refuge bunkers along promenade
 
-Bottom - Crew closer to the hangar should move to the closest available vehicle
+D'elegance District - 2 Clinton closet fallout shelters are available
+
+Hangar/Cargo/Engineering Districts - Crew should move to the closest available vehicle
 
 KDY "Block A" Refit
 -----
