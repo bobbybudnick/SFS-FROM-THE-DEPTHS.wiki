@@ -158,7 +158,7 @@ reactor explosions and subsequent ship breakup
 
 Residential District - Multipurpose refuge bunkers along promenade
 
-Technology/Citadel/D'elegance Districts - 2 Clinton closet fallout shelters are available
+Technology/Citadel/D'elegance Districts - 2 Clinton Closet fallout shelters are available
 
 Hangar/Cargo/Engineering Districts - Crew should move to the closest available vehicle
 
@@ -314,9 +314,9 @@ Variants
 
 253 - KDY "Block B" refit model without cargo
 
-295 - KDY "Block C" refit model with prefab base and mobile howitzer as cargo
+311 - KDY "Block C" refit model with prefab base and mobile howitzer as cargo
 
-296 - KDY "Block C" refit model without cargo
+312 - KDY "Block C" refit model without cargo
 
 Gallery
 -----
