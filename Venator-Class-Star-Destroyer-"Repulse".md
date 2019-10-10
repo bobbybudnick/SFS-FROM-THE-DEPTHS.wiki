@@ -293,13 +293,13 @@ The ship should take 1 to 5 minutes to load.  The framerate will be very low at 
 Ship Cargo  
 Ship cargo tends to outrun the ability for the tractor beam to hold it in place over 30 meters per second.  This is a blessing and a curse.  This means top speed is limited when carrying cargo but it is also used to easily deploy the carried cargo without a huge cargo door and all the problems involved with that.
 
-Repair Bots
+Repair Bots  
 A few of these are added to the ship but they do not work.  They just fly back and forth and do not repair anything.
 
-Fleet Functionality
+Fleet Functionality  
 The way fleets work is unclear.  There should be a way to fly in formation but there is no obvious way to do that.
 
-Immobility Issues
+Immobility Issues  
 Occasionally the vehicle will not be able to maneuver and will remain stuck at in the same orientation.  To correct this first teleport away from danger.  Then bring the vehicle out of play and bring it back in and wait for it to reappear.
 
 Variants
