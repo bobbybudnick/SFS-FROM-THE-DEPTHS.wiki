@@ -30,30 +30,30 @@ Quinary - 2 x medium turbolaser cannons
 Features - open plan "cruise ship" design - "Block C" featured
 -----
 Room to jog around the hangar bay  
-Multiple cargo areas of different sizes  
+Multiple yellow marked cargo areas of different sizes  
 2 basketball courts  
 2 tennis courts  
 2 fighting rings  
 Twin secret passages  
 Sickbay  
 Armory  
-Shooting range  
-Commanding officer suites  
+Shooting Range  
+Commanding Officer Chambers  
 3 turbolifts  
-Crew quarters and lounge  
-Aerospace officer quarters and lounge  
-Bridge officer quarters and lounge  
-Vip quarters and lounge  
-Guest quarters  
-Machine shops  
-Hydroponics labs  
-Science labs  
+Crew Quarters and Lounge  
+Aerospace Officer Quarters and Lounge  
+Bridge Officer Quarters and Lounge  
+VIP Quarters and Lounge  
+Guest Quarters  
+Machine Shops  
+Hydroponics Labs  
+Science Labs  
 Holotheater with box seats  
-2 engineering wings  
-Engineering offices  
-Engine control room  
-Launch control room  
-Hangar for 36 xwing size fighters and more  
+2 Engineering Wings  
+Engineering Offices  
+Engine Control Room  
+Launch Control Room  
+Hangar for 36 Xwing size fighters and more  
 1 forward cargo door  
 2 side cargo doors and associated airlocks  
 2 shuttle bays and associated airlocks  
@@ -65,38 +65,36 @@ Security Checkpoint
 Combat Information Center  
 Combat Operations Center  
 Galley  
-Crew mess  
-Officer mess  
-Commanding officer mess  
-Pilot ready room  
-Pilot staging room  
-Ship operations  
+Crew Mess  
+Officer Mess  
+Commanding Officer Mess  
+Pilot Ready Room  
+Pilot Staging Room  
+Ship Operations  
 10 bathrooms  
-2 food coolers  
-2 ammo storage  
-2 item storage  
-Spare parts storage  
-Main reactor  
-2 astrometrics rooms  
-4 escape pod bays  
-Hypermatter generator  
+2 Food Coolers  
+2 Ammo Storage  
+2 Item Storage  
+Spare Parts Storage  
+Main Reactor  
+2 Astrometrics rooms  
+4 Escape Pod Bays and associated airlocks  
+Hypermatter Generator  
 Computer Core  
 Network Operations Center  
 Data Library  
-2 conference rooms  
-Main spaceport terminal  
-2 satellite spaceport terminals  
-4 space TSA offices  
-2 science offices  
+2 Conference Rooms  
+Main Spaceport Terminal  
+2 Satellite Spaceport Terminals  
+3 Space TSA Offices  
+2 Science Offices  
 International Promenade  
-4 civilian evacuation shelters  
-2 crew evacuation shelters  
-2 Clinton Closet fallout shelters  
-Ten Forward bar  
-Aries bar and club  
+8 evacuation areas  
+Ten Forward Bar  
+Aries Bar and Club  
 Bureau of Bureaucracy  
 Subspace Communication Room  
-2 staterooms  
+2 Staterooms  
 Symmetry Square  
 Office of Naval Systems Design  
 Office of Combat Intelligence  
@@ -106,7 +104,7 @@ Primary School
 Marine Training Center  
 Shuttle School  
 Fighter Weapons School  
-5 holodecks  
+5 Holodecks  
 Holodeck Maintenance and Programming  
 Skywalk  
 2 Upper Science Labs  
@@ -121,7 +119,7 @@ Ship Plan - rooms by entrance deck - "Block C" featured
 ----- 
 deck 1 - Bridge/Aerospace Control Tower  
 deck 2 - Conference Rooms  
-deck 3 - Auxiliary Life Support
+deck 3 - Auxiliary Life Support  
 deck 4 - Bridge Officers Suites  
 deck 5 - Astrometrics/Commanding Officer's Bedroom/Upper Science Labs  
 deck 6 - Escape Pods/Antechamber/Chamber/Food Storage 2/Operations/Tower Security Posts  
@@ -133,7 +131,7 @@ deck 11 - Armory/Shooting Range/Halls of the Jedi/Network Operations Center
 deck 12 - Personal Holodecks 1, 2 and 3  
 deck 13 - Guest Quarters  
 deck 14 - Computer Core  
-deck 15 - Machine shops  
+deck 15 - Machine Shops  
 deck 16 - Aries Bar and Club  
 deck 17 - Hydroponics/Crew Evacuation Shelters/Non-Hazardous Storage/Promenade  
 deck 18 - Science Labs/Science Offices/Bathroom/Security Stations/Main Terminal  
@@ -147,7 +145,7 @@ deck 25 - Primary School/Marine Training Center/Shuttle School/Fighter Weapons S
 deck 26 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
 deck 27 - Cargo Control 3 and 4  
 deck 28 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
-deck 29 - Missile Access/Courts/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
+deck 29 - Missile Access/Sports/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
 
 Ship Sections and Evacuation Procedure - "Block C" featured
 -----
@@ -207,7 +205,7 @@ Security Stations added
 
 Major:  
 Citadel Endostructure Project  
-Extra cladding rooms added to support citadel district
+Extra cladding rooms added to support citadel
 
 Hangar Garage Expansion Initiative  
 Covers headquarters space for 6 squadrons
@@ -294,6 +292,15 @@ The ship should take 1 to 5 minutes to load.  The framerate will be very low at 
 
 Ship Cargo  
 Ship cargo tends to outrun the ability for the tractor beam to hold it in place over 30 meters per second.  This is a blessing and a curse.  This means top speed is limited when carrying cargo but it is also used to easily deploy the carried cargo without a huge cargo door and all the problems involved with that.
+
+Repair Bots
+A few of these are added to the ship but they do not work.  They just fly back and forth and do not repair anything.
+
+Fleet Functionality
+The way fleets work is unclear.  There should be a way to fly in formation but there is no obvious way to do that.
+
+Immobility Issues
+Occasionally the vehicle will not be able to maneuver and will remain stuck at in the same orientation.  To correct this first teleport away from danger.  Then bring the vehicle out of play and bring it back in and wait for it to reappear.
 
 Variants
 -----
