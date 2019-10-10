@@ -39,7 +39,7 @@ Sickbay
 Armory  
 Shooting Range  
 Commanding Officer Chambers  
-3 turbolifts  
+3 Turbolifts  
 Crew Quarters and Lounge  
 Aerospace Officer Quarters and Lounge  
 Bridge Officer Quarters and Lounge  
