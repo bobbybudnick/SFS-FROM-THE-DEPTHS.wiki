@@ -201,7 +201,10 @@ KDY "Block C" Refit
 Minor:  
 Further signage improvements  
 Turbolift improvements  
-Security Stations added
+Security Stations added  
+Upper Science Labs added  
+Tower Security Posts added  
+Major flight control improvements
 
 Major:  
 Citadel Endostructure Project  
@@ -321,9 +324,9 @@ Variants
 
 253 - KDY "Block B" refit model without cargo
 
-311 - KDY "Block C" refit model with prefab base and mobile howitzer as cargo
+315 - KDY "Block C" refit model with prefab base and mobile howitzer as cargo
 
-312 - KDY "Block C" refit model without cargo
+316 - KDY "Block C" refit model without cargo
 
 Gallery
 -----
