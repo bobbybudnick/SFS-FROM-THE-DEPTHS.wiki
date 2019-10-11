@@ -189,7 +189,8 @@ Shuttle bay expansion
 International promenade fitted  
 Emergency shelter improvements  
 Bridge strut upgrades including conference room/suites/aux life support  
-Bridge glass visibility improvements
+Bridge glass visibility improvements  
+Turbolift improvements
 
 Major:  
 Partner Organization - Alderaanian Aerospace Transport Incorporated  
@@ -200,11 +201,13 @@ KDY "Block C" Refit
 
 Minor:  
 Further signage improvements  
-Turbolift improvements  
+Further Turbolift improvements  
 Security Stations added  
 Upper Science Labs added  
 Tower Security Posts added  
-Major flight control improvements
+Major flight control improvements  
+Mainframe refurbishment  
+Continued adjustments of main laser limits
 
 Major:  
 Citadel Endostructure Project  
