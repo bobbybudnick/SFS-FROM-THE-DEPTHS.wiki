@@ -86,7 +86,7 @@ Data Library
 2 Conference Rooms  
 Main Spaceport Terminal  
 2 Satellite Spaceport Terminals  
-3 Space TSA Offices  
+4 Space TSA Offices  
 2 Science Offices  
 International Promenade  
 8 evacuation areas  
@@ -231,6 +231,31 @@ Donated by the commanding officer himself
 Ship Beautification Design Challenge  
 Students from the new school designed a relaxing luxury area
 
+KDY "Block D" Refit
+-----
+
+Rebuilt to duel the advanced battlecruiser "Thyr".
+
+aesthetic change and removal of blocks along sides  
+proton torpedo launchers changed from 4 to 6  
+proton torpedo launchers retooled to use less ammo  
+proton torpedo launchers set for medium range water usage  
+retro engines added  
+"dark matter" main reactor upgrade  
+corellian "db9-hydra" commercial wing reactors fitted  
+burt upgraded to burt 2 class  
+2 extra burt 2 class particle cannons fitted
+
+KDY "Block E" Refit
+-----
+
+Rebuilt to "Neter 2019" standard.
+
+huge amount of ion engines added  
+super advanced control system added  
+proton torpedoes optimized  
+auxiliary batteries now upgraded larger than primary
+
 Design Challenges
 ----- 
 
@@ -302,11 +327,17 @@ Ship cargo tends to outrun the ability for the tractor beam to hold it in place 
 Repair Bots  
 A few of these are added to the ship but they do not work.  They just fly back and forth and do not repair anything.
 
+Repair Arms
+These arms are unable to repair the ship from another vehicle.  Whether they are part of the same fleet or not or sharing resources or not they simply will not repair it.
+
 Fleet Functionality  
 The way fleets work is unclear.  There should be a way to fly in formation but there is no obvious way to do that.
 
 Immobility Issues  
 Occasionally the vehicle will not be able to maneuver and will remain stuck at in the same orientation.  To correct this first teleport away from danger.  Then bring the vehicle out of play and bring it back in and wait for it to reappear.
+
+Part Cutting Bug
+Previously when you would cut large portions off of your ship then they would despawn.  Now they fall away and the robot keeps trying to rebuild them.  This makes reverting changes very difficult.  Also any time you accidentally cut away part of your ship the robot is never there to save you.  Garbage functionality.
 
 Variants
 -----
