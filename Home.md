@@ -1,3 +1,5 @@
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2040%2038.jpg)
+
 Please choose a vehicle on the right to show information.
 
 All ships are constructed and tested mostly under the "Neter 2019" physics settings within the game.  The exceptions being damage and detection.  Damage is set from 1 to 10 and detection is set from .1 to 1.  The reasons are as follows:
@@ -20,4 +22,3 @@ Less parts in general
 Particle cannon accuracy is already underwhelming at a setting of 1  
 Tends to exclude vehicles that are both small and powerful
 
-![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2040%2038.jpg)
