@@ -327,7 +327,7 @@ Ship cargo tends to outrun the ability for the tractor beam to hold it in place 
 Repair Bots  
 A few of these are added to the ship but they do not work.  They just fly back and forth and do not repair anything.
 
-Repair Arms
+Repair Arms  
 These arms are unable to repair the ship from another vehicle.  Whether they are part of the same fleet or not or sharing resources or not they simply will not repair it.
 
 Fleet Functionality  
@@ -336,7 +336,7 @@ The way fleets work is unclear.  There should be a way to fly in formation but t
 Immobility Issues  
 Occasionally the vehicle will not be able to maneuver and will remain stuck at in the same orientation.  To correct this first teleport away from danger.  Then bring the vehicle out of play and bring it back in and wait for it to reappear.
 
-Part Cutting Bug
+Part Cutting Bug  
 Previously when you would cut large portions off of your ship then they would despawn.  Now they fall away and the robot keeps trying to rebuild them.  This makes reverting changes very difficult.  Also any time you accidentally cut away part of your ship the robot is never there to save you.  Garbage functionality.
 
 Variants
