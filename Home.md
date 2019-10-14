@@ -15,8 +15,8 @@ Tends to exclude vehicles that are both small and powerful
 
 Detection Changes
 -----
-Against targets like Thyr all the decoys and jammers will allow a remote control missile through  
-Removes additional unnecessary element but manuevering, speed and so on remain to consider  
+Against targets like Thyr all the decoys/jammers allow a remote control missile through  
+Removes additional element but manuevering, speed and so on remain to consider  
 Accurate gunnery was one of the best parts of the early versions of the game  
 Less parts in general  
 Particle cannon accuracy is already underwhelming at a setting of 1  
