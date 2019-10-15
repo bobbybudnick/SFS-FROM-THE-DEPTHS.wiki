@@ -111,7 +111,7 @@ Skywalk
 2 Tower Vestibule Security Posts  
 Catapult launcher and ship edge launcher  
 Warning light in cargo bay when forward door is open  
-Blast door for data library when shields are up  
+Blast door for data library  
 Aerial cargo drop system  
 Automated popup particle cannon and control logic
 
