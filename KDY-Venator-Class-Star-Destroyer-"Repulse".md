@@ -474,7 +474,7 @@ The improved hangar deck of "Block C"
 
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2024%2049.jpg)
-Sports venues are featured heavily
+Enough sports venues are available to entertain a sizeable crew
 
 
 ***
