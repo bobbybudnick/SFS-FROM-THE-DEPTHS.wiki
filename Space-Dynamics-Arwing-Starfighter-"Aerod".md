@@ -5,7 +5,7 @@ Meant for a similar purpose as ARC-170.  Comfortable long range cruising to figh
 Star Wars backstory:
 Design licensed from a trader in the Lylat system.  Can deliver a "negotiation" team of jedi in the back.  Not easy to reproduce but is possible once Rebellion scientists figured out the intracacies of the G-Diffuser.  The delicate wings were modified for easier carrier storage.  There is a rumor these ships were carted around in fox shaped frigates.
 
-Weapons:
+Weapons:  
 Primary - 2 x turbolaser  
 Secondary - 1 x smart bomb
 
