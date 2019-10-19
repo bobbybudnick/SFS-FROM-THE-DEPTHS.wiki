@@ -109,7 +109,7 @@ Holodeck Maintenance and Programming
 Skywalk  
 2 Upper Science Labs  
 2 Tower Vestibule Security Posts  
-Engineering Catwalk and Hyperdrive Control Rooms
+Engineering Catwalk and Hyperdrive Control Rooms  
 Catapult launcher and ship edge launcher  
 Warning light in cargo bay when forward door is open  
 Blast door for data library  
