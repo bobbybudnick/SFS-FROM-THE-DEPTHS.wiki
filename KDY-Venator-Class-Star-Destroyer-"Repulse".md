@@ -1,4 +1,4 @@
-This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  185000+ blocks.  301 rooms.  29 decks.  Room for at least hundreds of individuals.
+This awesome vehicle is modeled after the Venator Class Star Destroyer as seen in Star Wars. 1000m long.  185000+ blocks.  307 rooms.  29 decks.  Room for at least hundreds of individuals.
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-01_16%2034%2046.jpg)
 
@@ -254,7 +254,10 @@ Rebuilt to "Neter 2019" standard.
 huge amount of ion engines added  
 super advanced control system added  
 proton torpedoes optimized  
-auxiliary batteries now upgraded larger than primary
+auxiliary batteries now upgraded larger than primary  
+more canonical engine nacelles added  
+hyperdrive added  
+auxiliary wing reactors added
 
 Design Challenges
 ----- 
@@ -338,6 +341,9 @@ Occasionally the vehicle will not be able to maneuver and will remain stuck at i
 
 Part Cutting Bug  
 Previously when you would cut large portions off of your ship then they would despawn.  Now they fall away and the robot keeps trying to rebuild them.  This makes reverting changes very difficult.  Also any time you accidentally cut away part of your ship the robot is never there to save you.  Garbage functionality.
+
+Landing  
+The game tends to slow down or crash upon landing on terrain.  It is best to drop cargo over land and then land on the ocean.
 
 Variants
 -----
