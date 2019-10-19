@@ -371,8 +371,10 @@ Variants
 Finishing example 2 - KDY "Block D" refit model without cargo
 
 Finishing example 45 - KDY "Block E" refit model with base, howitzer, and assault truck as cargo
+(very bad framerate because number of ion engines)
 
 Finishing example 46 - KDY "Block E" refit model without cargo
+(bad framerate because number of ion engines)
 
 Gallery
 -----
