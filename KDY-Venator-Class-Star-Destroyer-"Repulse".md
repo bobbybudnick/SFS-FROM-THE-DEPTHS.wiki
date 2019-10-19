@@ -374,6 +374,10 @@ A full look at the ship
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-07_12%2009%2021.jpg)
 "Block C" with canonical forward medium turbolasers
 
+***
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-19_12%2027%2012.jpg)
+"Block E" with more correct engine section
 
 ***
 
