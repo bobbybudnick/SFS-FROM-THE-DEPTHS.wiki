@@ -109,6 +109,7 @@ Holodeck Maintenance and Programming
 Skywalk  
 2 Upper Science Labs  
 2 Tower Vestibule Security Posts  
+Engineering Catwalk and Hyperdrive Control Rooms
 Catapult launcher and ship edge launcher  
 Warning light in cargo bay when forward door is open  
 Blast door for data library  
@@ -139,10 +140,11 @@ deck 19 - Data Library
 deck 20 - Bureau of Bureaucracy  
 deck 21 - Sickbay  
 deck 22 - Cargo Control 1 and 2/Engineering Offices  
-deck 23 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
-deck 24 (continued) - ONSD/OCI/DG Office/DG Guardhouse/Ten Forward/Fallout shelters  
+deck 23 - ONSD/OCI/DG Office/DG Guardhouse/Ten Forward/Fallout shelters 
+deck 24 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
 deck 25 - Primary School/Marine Training Center/Shuttle School/Fighter Weapons School  
 deck 26 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
+deck 26 (continued) - Engineering Catwalk/Hyperdrive Control Rooms  
 deck 27 - Cargo Control 3 and 4  
 deck 28 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
 deck 29 - Missile Access/Sports/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
@@ -364,9 +366,13 @@ Variants
 
 253 - KDY "Block B" refit model without cargo
 
-315 - KDY "Block C" refit model with prefab base and mobile howitzer as cargo
+325 - KDY "Block C" refit model with prefab base and mobile howitzer as cargo
 
-316 - KDY "Block C" refit model without cargo
+Finishing example 2 - KDY "Block D" refit model without cargo
+
+Finishing example 45 - KDY "Block E" refit model with base, howitzer, and assault truck as cargo
+
+Finishing example 46 - KDY "Block E" refit model without cargo
 
 Gallery
 -----
