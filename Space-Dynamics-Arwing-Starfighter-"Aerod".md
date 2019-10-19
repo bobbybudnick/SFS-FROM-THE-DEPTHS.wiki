@@ -1,4 +1,6 @@
-This vehicle is a long range recon fighter.  Based on the Arwing as seen in Starfox.  Complement 1-10.
+This vehicle is a long range recon fighter.  Based on the Arwing as seen in Starfox.  Complement 1-14.
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-19_11%2052%2045.jpg)
 
 Meant for a similar purpose as ARC-170.  Comfortable long range cruising to fight or to scout.  Can sortie to defend the fleet along with X-wings if necessary.  Ample airlock space.  Room for a small galley.
 
