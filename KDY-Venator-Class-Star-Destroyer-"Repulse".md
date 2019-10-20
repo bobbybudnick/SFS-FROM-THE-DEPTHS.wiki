@@ -258,7 +258,7 @@ super advanced control system added
 proton torpedoes optimized  
 auxiliary batteries now upgraded larger than primary  
 more canonical engine nacelles added  
-hyperdrive added  
+commercial hyperdrive "tesseract twin" added  
 auxiliary wing reactors added
 
 Design Challenges
