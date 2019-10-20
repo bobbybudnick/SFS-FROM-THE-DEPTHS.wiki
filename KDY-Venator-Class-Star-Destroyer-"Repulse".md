@@ -140,7 +140,7 @@ deck 19 - Data Library
 deck 20 - Bureau of Bureaucracy  
 deck 21 - Sickbay  
 deck 22 - Cargo Control 1 and 2/Engineering Offices  
-deck 23 - ONSD/OCI/DG Office/DG Guardhouse/Ten Forward/Fallout shelters 
+deck 23 - ONSD/OCI/DG Office/DG Guardhouse/Ten Forward Bar/Fallout shelters  
 deck 24 - Food Storage 1/Materials/Launch Control/CIC/COC/Security/Brig/Crew Suites  
 deck 25 - Primary School/Marine Training Center/Shuttle School/Fighter Weapons School  
 deck 26 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor  
