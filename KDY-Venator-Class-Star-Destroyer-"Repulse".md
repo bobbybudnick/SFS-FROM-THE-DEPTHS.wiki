@@ -147,7 +147,8 @@ deck 26 - Galley/Ammo Holds/Side Cargo Bays/Engineering Wings/Main Reactor
 deck 26 (continued) - Engineering Catwalk/Hyperdrive Control Rooms  
 deck 27 - Cargo Control 3 and 4  
 deck 28 - Crew Mess/Officer's Mess/Commanding Officer's Mess/Ready Room/Staging Room  
-deck 29 - Missile Access/Sports/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals
+deck 29 - Missile Access/Sports/Shuttle Bays/Cannon Access/Engine Control/Sat Terminals  
+deck 29 (continued) - Cargo Control 5 and 6
 
 Ship Sections and Evacuation Procedure - "Block C" featured
 -----
