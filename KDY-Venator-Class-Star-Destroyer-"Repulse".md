@@ -259,7 +259,7 @@ proton torpedoes optimized
 auxiliary batteries now upgraded larger than primary  
 more canonical engine nacelles added  
 commercial hyperdrive "tesseract twin" added  
-auxiliary wing reactors added
+auxiliary wing reactors "powerwall 3000ad" added
 
 Design Challenges
 ----- 
