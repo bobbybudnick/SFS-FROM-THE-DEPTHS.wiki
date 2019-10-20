@@ -348,6 +348,12 @@ Previously when you would cut large portions off of your ship then they would de
 Landing  
 The game tends to slow down or crash upon landing on terrain.  It is best to drop cargo over land and then land on the ocean.
 
+Map strangeness
+Better off map behavior is needed.  When off map The E button does not work properly and sends the view back to the map edge.  Enemy icons also disappear and there is no way to see where they are or what their speed or altitude is.
+
+Missile Visibility
+Missile icons should be greatly enlarged and painted a color that contrasts with the map itself.  They are nearly invisible as they are now.
+
 Variants
 -----
 
