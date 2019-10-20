@@ -390,8 +390,8 @@ A full look at the ship
 
 ***
 
-![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-19_12%2027%2012.jpg)
-"Block E" with more correct engine section
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-20_09%2053%2028.jpg)
+"Block E" sits in the water after chasing another spaceship away
 
 ***
 
@@ -418,6 +418,11 @@ Deck 1 shown with ops below
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2021%2026.jpg)
 Aft shot showing the many engines required to get the ship moving
+
+***
+
+![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-10-19_12%2027%2012.jpg)
+"Block E" with more correct engine section
 
 
 ***
