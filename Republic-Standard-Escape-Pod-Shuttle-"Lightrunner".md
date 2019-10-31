@@ -1,4 +1,4 @@
-This vehicle is an escape pod as seen in many science fiction universes.  Complement 1-3.
+This vehicle is an escape shuttle pod as seen in many science fiction universes.  Complement 1-3.
 
 ![](https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/2019-09-26_16%2048%2020.jpg)
 
