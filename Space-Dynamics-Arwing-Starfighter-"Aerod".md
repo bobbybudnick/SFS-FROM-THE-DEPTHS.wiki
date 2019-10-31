@@ -13,3 +13,5 @@ Secondary - 1 x smart bomb
 
 Variants:
 
+3 - Standard version for carrier or standalone operations  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/ARWINGAVIONICSUPGRADE3.blueprint
