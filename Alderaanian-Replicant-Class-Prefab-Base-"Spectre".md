@@ -15,7 +15,9 @@ Tertiary - anti aircraft lasers
 
 Variants:
 
-15 - Standard version with starship dock.
+15 - Standard version with starship dock.  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/SPECTREBASE15.blueprint
 
-COMPACT - Minimized version to fit within cargo holds.
+COMPACT - Minimized version to fit within cargo holds.  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/SPECTREBASECOMPACT12.blueprint
 
