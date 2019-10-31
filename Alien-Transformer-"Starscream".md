@@ -16,7 +16,6 @@ Secondary - 8 x medium proton torpedo launcher
 
 Variants:
 
-81 - Standard Version for piloted control or AI control.
-
-FLEET - Fleet optimized version with better space handling and AI default off for fleet maneuvers.
+91 - Standard Version for piloted control or AI control.  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/STARSCREAM91.blueprint
 
