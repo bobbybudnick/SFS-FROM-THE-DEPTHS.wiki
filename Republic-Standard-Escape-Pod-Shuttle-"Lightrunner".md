@@ -13,5 +13,6 @@ none
 
 Variants:
 
-4 - Standard version for piloted control only.
+7 - Standard version for piloted control only.  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/ESCAPEPOD7.blueprint
 
