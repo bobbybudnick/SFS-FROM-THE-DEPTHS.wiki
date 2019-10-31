@@ -369,9 +369,11 @@ https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR187.bluep
 188 - Pre-refit model without cargo  
 https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR188.blueprint
 
-228 - KDY "Block A" refit model with prefab base and mobile howitzer as cargo
+228 - KDY "Block A" refit model with prefab base and mobile howitzer as cargo  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR228.blueprint
 
-229 - KDY "Block A" refit model without cargo
+229 - KDY "Block A" refit model without cargo  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR229.blueprint
 
 252 - KDY "Block B" refit model with prefab base and mobile howitzer as cargo  
 https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR252.blueprint
