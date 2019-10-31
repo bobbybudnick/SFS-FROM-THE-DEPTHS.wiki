@@ -13,6 +13,8 @@ Primary - 4 x turbolaser
 
 Variants:  
 
-31 - Standard version for piloted or AI flight.  AI is off by default.
+40 - Lead nosed version for inherently stable flight  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/XWING40.blueprint
 
-FLEET - Fleet optimized version for automatic carrier launching.  AI is on by default.
+ALLOY - Alloy nosed version for dogfighting maneuvers  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/XWINGALLOY20.blueprint
