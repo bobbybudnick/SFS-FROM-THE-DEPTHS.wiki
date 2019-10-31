@@ -17,4 +17,6 @@ Weapons:
 
 Variants:  
 
-25 - Standard version for piloted or AI flight.  AI is off by default.
+31 - Standard version for piloted or AI flight.  AI is off by default.  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/TIBERIUM31.blueprint
+
