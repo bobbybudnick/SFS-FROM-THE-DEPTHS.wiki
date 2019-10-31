@@ -13,5 +13,5 @@ Tertiary - 2 x 20mm cannons
 
 Variants:
 
-COMPACT - Version designed for easy cargo bay fitment.  
+COMPACT - Version designed for easy cargo bay fitment.  For piloted control only.  
 https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/MEDIUMTANKCOMPACT1.blueprint
