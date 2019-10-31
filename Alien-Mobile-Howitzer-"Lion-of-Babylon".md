@@ -18,6 +18,5 @@ Quinary - 10 x 40mm flak gun
 
 Variants:
 
-46 - Standard version for piloted driving and piloted or AI fire control.
-
-COMPACT - Version with origin block on front low to ground for cargo bay parking.
+COMPACT - Version with origin block on front low to ground for cargo bay parking.  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/HEAVYTANKCOMPACT2.blueprint
