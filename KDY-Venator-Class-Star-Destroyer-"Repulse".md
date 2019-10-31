@@ -357,31 +357,41 @@ Missile icons should be greatly enlarged and painted a color that contrasts with
 Variants
 -----
 
-50 - Spaceframe
+50 - Spaceframe  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR50.blueprint
 
-77 - Flying model pre-fitting out
+77 - Flying model pre-fitting out  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR77.blueprint
 
-187 - Pre-refit model with prefab base and mobile howitzer as cargo
+187 - Pre-refit model with prefab base and mobile howitzer as cargo  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR187.blueprint
 
-188 - Pre-refit model without cargo
+188 - Pre-refit model without cargo  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR188.blueprint
 
 228 - KDY "Block A" refit model with prefab base and mobile howitzer as cargo
 
 229 - KDY "Block A" refit model without cargo
 
-252 - KDY "Block B" refit model with prefab base and mobile howitzer as cargo
+252 - KDY "Block B" refit model with prefab base and mobile howitzer as cargo  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR252.blueprint
 
-253 - KDY "Block B" refit model without cargo
+253 - KDY "Block B" refit model without cargo  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR253.blueprint
 
-325 - KDY "Block C" refit model with prefab base and mobile howitzer as cargo
+325 - KDY "Block C" refit model with prefab base and mobile howitzer as cargo  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATOR325.blueprint
 
-Finishing example 2 - KDY "Block D" refit model without cargo
+Finishing example 2 - KDY "Block D" refit model without cargo  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATORFINISHINGEXAMPLE2.blueprint
 
-Finishing example 47 - KDY "Block E" refit model with base, howitzer, and assault truck as cargo  
-(very bad framerate because number of ion engines)
+Finishing example 49 - KDY "Block E" refit model with base, howitzer, and assault truck as cargo  
+(very bad framerate because number of ion engines)  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATORFINISHINGEXAMPLE49.blueprint
 
-Finishing example 48 - KDY "Block E" refit model without cargo  
-(bad framerate because number of ion engines)
+Finishing example 50 - KDY "Block E" refit model without cargo  
+(bad framerate because number of ion engines)  
+https://github.com/bobbybudnick/SFS-FROM-THE-DEPTHS/blob/master/VENATORFINISHINGEXAMPLE50.blueprint
 
 Gallery
 -----
